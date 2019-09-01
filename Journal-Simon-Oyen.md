@@ -7,4 +7,7 @@ Google-Drive-Setup for Documents, Basic Prospectus-Outline created
 ### 8/30/2019 (1 hour)
 Work on the Prospectus (my personal strengths / growth areas)
 
-# Total: 2.5 hour(s)
+### 9/01/2019 (0.5 hour)
+Work on the Prospectus (project details)
+
+# Total: 3 hours
