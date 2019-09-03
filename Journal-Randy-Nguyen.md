@@ -7,4 +7,7 @@ Created journal on Github. Added personal strengths and growth areas as well as 
 ### 09/01/2019 (2 hour):
 Team meeting via Discord. Updated my personal strengths and growth areas on the Prospectus. Read the ZenHub summary and practiced using ZenHub on a new repo. Created a Zenhub workspace for Nesteo.
 
-# Total: 3.5 Hours
+### 09/03/2019 (0.5 hour):
+Formatting prospectus to change the bullet points under the team's technical strengths and growth areas to sentence form. Found the 8th ACM principle that is relevant to our project
+
+# Total: 4 Hours
