@@ -10,4 +10,7 @@ Work on the Prospectus (my personal strengths / growth areas)
 ### 9/01/2019 (1.5 hour)
 Work on the Prospectus (project details), Video-Call (prospectus)
 
-# Total: 3 hours
+### 9/04/2019 (0.5 hour)
+Work on the Prospectus (reformatting)
+
+# Total: 3.5 hours
