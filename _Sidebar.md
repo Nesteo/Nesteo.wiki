@@ -1,4 +1,5 @@
 * [**Home**](Home)
+* [**Project Prospectus**](Project-Prospectus)
 * [**Journals**](Journals)
   * [Simon Oyen](Journal-Simon-Oyen)
   * [Marcus Wichelmann](Journal-Marcus-Wichelmann)
