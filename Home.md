@@ -1,5 +1,4 @@
 # Welcome to the Nesteo wiki!
 
-[Project Prospectus](Project-Prospectus)
-
-[Journals](Journals)
+* [Project Prospectus](Project-Prospectus)
+* [Journals](Journals)
