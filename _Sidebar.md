@@ -1,5 +1,6 @@
 * [**Home**](Home)
 * [**Project Prospectus**](Project-Prospectus)
+* [**Feasibility Study**](Feasibility-Study)
 * [**Journals**](Journals)
   * [Simon Oyen](Journal-Simon-Oyen)
   * [Marcus Wichelmann](Journal-Marcus-Wichelmann)
