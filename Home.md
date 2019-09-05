@@ -1,6 +1,7 @@
 # Welcome to the Nesteo wiki!
 
 * [**Home**](Home)
+* [**Project Description**](Project-Description)
 * [**Project Prospectus**](Project-Prospectus)
 * [**Feasibility Study**](Feasibility-Study)
 * [**Sprint Reports**](Sprint-Reports)
