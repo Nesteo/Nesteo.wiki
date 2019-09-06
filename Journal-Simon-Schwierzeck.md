@@ -5,4 +5,4 @@ Created development journal. Zenhub/Github setup.
 Working on prospectus,
 prospectus meeting with entire project group.
 
-# Total: 2 hours
+# Total: 3.5 hours
