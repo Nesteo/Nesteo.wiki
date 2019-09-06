@@ -7,4 +7,7 @@ Working on prospectus. Video call with entire project group
 ### 9/03/2019 (1.5 hours)
 Working on team-member and project description in prospectus.
 
+### 9/06/2019 (1 hour)
+Prospectus presentation
+
 # Total: 4 hour(s)
