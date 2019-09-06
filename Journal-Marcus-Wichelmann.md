@@ -10,4 +10,4 @@ Working on team-member and project description in prospectus.
 ### 9/06/2019 (1 hour)
 Prospectus presentation
 
-# Total: 4 hour(s)
+# Total: 5 hour(s)
