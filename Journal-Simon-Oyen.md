@@ -13,7 +13,7 @@ Work on the Prospectus (project details), Video-Call (prospectus)
 ### 9/04/2019 (0.5 hour)
 Work on the Prospectus (reformatting), work on the project portal
 
-### 9/09/2019 (0.5 hour)
-Research for maps in flutter
+### 9/09/2019 (1.5 hour)
+Research for maps in flutter, prospectus presentation
 
-# Total: 4 hours
+# Total: 6 hours
