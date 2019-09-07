@@ -10,4 +10,7 @@ Team meeting via Discord. Updated my personal strengths and growth areas on the 
 ### 09/03/2019 (1.5 hour):
 Formatting prospectus to change the bullet points under the team's technical strengths and growth areas to sentence form. Found the 8th ACM principle that is relevant to our project. Started learning Dart in a browser. Read background on Dart here https://hackernoon.com/why-flutter-uses-dart-dd635a054ebf.
 
-# Total: 5 Hours
+### 09/06/2019 (0.75 hour):
+Propectus call.
+
+# Total: 5.75 Hours
