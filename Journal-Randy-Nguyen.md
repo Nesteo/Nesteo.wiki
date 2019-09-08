@@ -13,4 +13,7 @@ Formatting prospectus to change the bullet points under the team's technical str
 ### 09/06/2019 (0.75 hour):
 Propectus call.
 
-# Total: 5.75 Hours
+### 09/08/2019 (1.5 hour):
+Started a Flutter/Dart course and installed Flutter and Android Studio. Ran into an Flutter installation issue but resolved this. Still need to download an emulator.
+
+# Total: 7.25 Hours
