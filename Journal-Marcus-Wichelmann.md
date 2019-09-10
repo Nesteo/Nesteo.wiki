@@ -10,4 +10,7 @@ Working on team-member and project description in prospectus.
 ### 9/06/2019 (1 hour)
 Prospectus presentation
 
-# Total: 5 hour(s)
+### 9/10/2019 (0.5 hours)
+Slack activity and some research regarding the feasabillity study
+
+# Total: 5.5 hour(s)
