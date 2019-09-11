@@ -10,10 +10,18 @@ Team meeting via Discord. Updated my personal strengths and growth areas on the 
 ### 09/03/2019 (1.5 hour):
 Formatting prospectus to change the bullet points under the team's technical strengths and growth areas to sentence form. Found the 8th ACM principle that is relevant to our project. Started learning Dart in a browser. Read background on Dart here https://hackernoon.com/why-flutter-uses-dart-dd635a054ebf.
 
-### 09/06/2019 (0.75 hour):
+### 09/06/2019 (1 hour):
 Propectus call.
 
 ### 09/08/2019 (1.5 hour):
-Started a Flutter/Dart course and installed Flutter and Android Studio. Ran into an Flutter installation issue but resolved this. Still need to download an emulator.
+Started a Flutter/Dart online course
+https://www.youtube.com/watch?v=x0uinJvhNxI&t=3116s 
+and installed Flutter and Android Studio. Ran into an Flutter installation issue on windows desktop but resolved this. Still need to download an emulator.
 
-# Total: 7.25 Hours
+### 09/09/2019 (0.5 hour):
+Installed Android Studio and phone emulator on windows laptop.
+
+### 09/11/2019 (1.5 hour):
+Finished the "Getting Started" module of the online course and ran the demo Flutter app on a Pixel 2 emulator.
+
+# Total: 9.5 Hours
