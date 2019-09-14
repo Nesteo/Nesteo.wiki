@@ -13,4 +13,7 @@ Prospectus presentation
 ### 9/10/2019 (0.5 hours)
 Slack activity and some research regarding the feasabillity study
 
-# Total: 5.5 hour(s)
+### 9/12/2019 (2 hours)
+Meeting with a ringing association to discuss practical requirements for real-world use.
+
+# Total: 7.5 hour(s)
