@@ -24,4 +24,7 @@ Installed Android Studio and phone emulator on windows laptop.
 ### 09/11/2019 (1.5 hour):
 Finished the "Getting Started" module of the online course and ran the demo Flutter app on a Pixel 2 emulator.
 
-# Total: 9.5 Hours
+### 09/13/2019 (3 hour):
+Completed the online course and created a practice app for answering a survey and restarting the survey.
+
+# Total: 12.5 Hours
