@@ -30,4 +30,7 @@ Completed the online course and created a practice app for answering a survey an
 ### 09/15/2019 (2 Hour):
 Viewed data sheets. Completed Team Eval 1. Looked into HTTP and Retrofit libraries.
 
-# Total: 14.5 Hours
+### 09/16/2019 (1.5 Hour):
+Work on Feasibility report. Troubleshoot Google Maps API in flutter. Feasibility report call.
+
+# Total: 16 Hours
