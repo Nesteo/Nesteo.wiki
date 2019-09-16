@@ -8,4 +8,8 @@ prospectus meeting with entire project group.
 ### 9/06/19 (1 hours)
 Prospectus presentation.
 
-# Total: 4.5 hours
+### 9/16/19 (3 hours)
+Feasibility study preperations & discussion
+Feasibility study presentation.
+
+# Total: 7.5 hours
