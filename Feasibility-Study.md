@@ -1,8 +1,6 @@
 # Feasibility Study - Nesteo
 
-
 # General
-
 
 ## What is the basic organization of the system?
 
@@ -69,8 +67,6 @@ Flutter will be used as a app-framework.
 
 Packages that will be used:
 
-
-
 *   http for communication with the backend ([https://pub.dev/packages/http](https://pub.dev/packages/http))
 *   google_maps_flutter for map-displaying ([https://pub.dev/packages/google_maps_flutter](https://pub.dev/packages/google_maps_flutter))
 *   test for unit-testing ([https://pub.dev/packages/test](https://pub.dev/packages/test))
@@ -85,17 +81,9 @@ Packages that will be used:
 Development will be done with vscode ([https://code.visualstudio.com/](https://code.visualstudio.com/)) or Android Studio ([https://developer.android.com/studio/](https://developer.android.com/studio/)) using the flutter and dart-plugins on Windows and Linux.
 
 
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/Feasibility-Study1.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/Feasibility-Study1.png "image_tooltip")
 
-
-
 ## Milestones
-
-
 
 *   Sprint 1
     *   Setting up a project
@@ -123,17 +111,13 @@ Every area needs one responsible person. The area, which a person is responsible
 
 **Testing:** Keeping track of unit-test- and widget-test-coverage, creating integration-tests, giving feedback (creating issues) - _Simon Oyen_
 
-**Layout / Design: **Creating the structure as well as the logical connections between every part of the app (routes) - _Simon Schwierzeck_
+**Layout / Design:** Creating the structure as well as the logical connections between every part of the app (routes) - _Simon Schwierzeck_
 
-**Communication: **Aspects of the app that require communication with the backend  - _Simon Oyen_
+**Communication:** Aspects of the app that require communication with the backend  - _Simon Oyen_
 
-**Logic: **Main part of the app, layer between the GUI and the communication parts, focuses on getting given data displayable or storable - _Randy Nguyen_
-
-
-
+**Logic:** Main part of the app, layer between the GUI and the communication parts, focuses on getting given data displayable or storable - _Randy Nguyen_
 
 # Backend
-
 
 ## What languages will be used?
 
