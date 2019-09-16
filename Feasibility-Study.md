@@ -47,21 +47,16 @@ Changes in the backend API will be automatically published to a swagger-based AP
 ### Testing
 
 
-# **The frontend** should be tested with unit, widget- and integration-tests. That means single functions/classes, complete app-widgets and the whole system must be tested. \
+**The frontend** should be tested with unit, widget- and integration-tests. That means single functions/classes, complete app-widgets and the whole system must be tested. \
 The author of a class or function is responsible for the unit-test. Widget-tests should be written by everyone that collaborated on the widget for the specific parts. \
 Integration-tests should be created by a person mainly responsible for testing in collaboration with the rest of the team.
 
 
-# **The backend** will be tested using unit- and integration tests that are executed as part of the CI. Tests are built using xUnit and the isolation of unit tests is ensured using the mocking framework Moq4. Integration tests are executed against a dummy database on a MariaDB instance that will be started up a service in the CI pipeline.
+**The backend** will be tested using unit- and integration tests that are executed as part of the CI. Tests are built using xUnit and the isolation of unit tests is ensured using the mocking framework Moq4. Integration tests are executed against a dummy database on a MariaDB instance that will be started up a service in the CI pipeline.
 
 Unit tests will be written for every class where it’s relevant for by the developer who implemented it. A powerful dependency injection framework and the abstraction using interfaces will ensure that classes are well testable.
 
-
-# 
-
-
 # Frontend
-
 
 ## What languages will be used?
 
