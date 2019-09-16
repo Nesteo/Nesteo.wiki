@@ -19,4 +19,4 @@ Research for maps in flutter, prospectus presentation
 ### 9/16/2019 (6 hours)
 Work on the feasibility study
 
-# Total: 10 hours
+# Total: 12 hours
