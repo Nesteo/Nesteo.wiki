@@ -27,4 +27,7 @@ Finished the "Getting Started" module of the online course and ran the demo Flut
 ### 09/13/2019 (3 hour):
 Completed the online course and created a practice app for answering a survey and restarting the survey.
 
-# Total: 12.5 Hours
+### 09/15/2019 (1.5 Hour):
+Completed Team Eval 1. Looked into HTTP and Retrofit libraries.
+
+# Total: 14 Hours
