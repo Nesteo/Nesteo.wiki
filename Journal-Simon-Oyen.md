@@ -16,4 +16,7 @@ Work on the Prospectus (reformatting), work on the project portal
 ### 9/09/2019 (1.5 hour)
 Research for maps in flutter, prospectus presentation
 
-# Total: 6 hours
+### 9/16/2019 (4 hours)
+Work on the feasibility study
+
+# Total: 10 hours
