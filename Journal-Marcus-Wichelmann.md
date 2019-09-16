@@ -16,4 +16,7 @@ Slack activity and some research regarding the feasabillity study
 ### 9/12/2019 (2 hours)
 Meeting with a ringing association to discuss practical requirements for real-world use.
 
-# Total: 7.5 hour(s)
+### 9/16/2019 (3 hours)
+Work on feasabillity study document. Team meeting.
+
+# Total: 10.5 hour(s)
