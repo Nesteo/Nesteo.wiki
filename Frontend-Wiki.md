@@ -1,1 +1,1 @@
-Everthing related to the frontend development
+Everything related to the frontend development
