@@ -7,16 +7,19 @@ Google-Drive-Setup for Documents, Basic Prospectus-Outline created
 ### 8/30/2019 (1 hour)
 Work on the Prospectus (my personal strengths / growth areas)
 
-### 9/01/2019 (1.5 hour)
+### 9/01/2019 (1.5 hours)
 Work on the Prospectus (project details), Video-Call (prospectus)
 
 ### 9/04/2019 (0.5 hour)
 Work on the Prospectus (reformatting), work on the project portal
 
-### 9/09/2019 (1.5 hour)
+### 9/09/2019 (1.5 hours)
 Research for maps in flutter, prospectus presentation
 
 ### 9/16/2019 (6 hours)
 Work on the feasibility study
 
-# Total: 12 hours
+### 10/16/2019 (0.5 hour)
+Restructured the Wiki
+
+# Total: 12.5 hours
