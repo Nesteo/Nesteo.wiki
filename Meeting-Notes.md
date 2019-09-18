@@ -4,3 +4,4 @@ A place for meeting notes
 |---|--------|----------------------|
 | 01|09/18/19|[LINK](meeting-091819)|
 |...|...     |...                   |
+| 00|01/01/70|[TEMPLATE](meeting-template)|
