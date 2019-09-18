@@ -1,10 +1,12 @@
 Sitemap
 * [**Home**](Home)
 * [**Project Portal**](Project-Portal)
-  * [**Project Description**](Project-Description)
-  * [**Project Prospectus**](Project-Prospectus)
-  * [**Feasibility Study**](Feasibility-Study)
-  * [**Sprint Reports**](Sprint-Reports)
+  * **Deliverables**
+    * [**Project Description**](Project-Description)
+    * [**Project Prospectus**](Project-Prospectus)
+    * [**Feasibility Study**](Feasibility-Study)
+    * [**Sprint Reports**](Sprint-Reports)
+  * [**Meeting Notes**](Meeting-Notes)
   * [**Journals**](Journals)
     * [Simon Oyen](Journal-Simon-Oyen)
     * [Marcus Wichelmann](Journal-Marcus-Wichelmann)
