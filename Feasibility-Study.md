@@ -134,14 +134,15 @@ The use of Linux is recommended. Developing on Windows is possible, as long as t
         *   Continuous Integration
         *   Automated tests
         *   Database connection
+        *   Authentication mechanisms
+    *   Creation of entity classes for the database mapper
     *   Specify the REST-API
     *   Deliver (dummy-) data to the frontend
 *   Sprint 2
-    *   Creation of entity classes for the database mapper
-    *   Authentication mechanisms
     *   Data retrieval
 *   Sprint 3
     *   APIs for creation and management of nesting boxes
+    *   APIs for offline synchronization
     *   (Attempt to import existing data)
 *   Sprint 4
     *   APIs for creation and management of nesting box inspections
