@@ -19,4 +19,7 @@ Meeting with a ringing association to discuss practical requirements for real-wo
 ### 9/16/2019 (3 hours)
 Work on feasabillity study document. Team meeting.
 
-# Total: 10.5 hour(s)
+### 9/17/2019 (8 hours)
+Started with setting up a basic project structure with routing, authentication and RFC 7807 compilant error handling.
+
+# Total: 18.5 hour(s)
