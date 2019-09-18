@@ -19,7 +19,10 @@ Research for maps in flutter, prospectus presentation
 ### 9/16/2019 (6 hours)
 Work on the feasibility study
 
-### 10/16/2019 (0.5 hour)
+### 9/17/2019 (0.5 hour)
 Restructured the Wiki
 
-# Total: 12.5 hours
+### 9/18/2019 (1.5 hours)
+Adding Milestones and issues from the feas. study to the ZenHub-Workspace
+
+# Total: 14 hours
