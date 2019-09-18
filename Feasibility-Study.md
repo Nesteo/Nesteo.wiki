@@ -90,7 +90,7 @@ Development will be done with vscode ([https://code.visualstudio.com/](https://c
 
 ## Division of labor
 
-Every area needs one responsible person. The area, which a person is responsible for, should be the prioritized area to work on and keep track of other people working on tasks in that area. That doesn’t mean the person can’t work on tasks from other areas. \
+Every area needs one responsible person. The area, which a person is responsible for, should be the prioritized area to work on and keep track of other people working on tasks in that area. That doesn’t mean the person can’t work on tasks from other areas.
 
 **Testing:** Keeping track of unit-test- and widget-test-coverage, creating integration-tests, giving feedback (creating issues) - _Simon Oyen_
 
