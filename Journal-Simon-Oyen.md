@@ -22,7 +22,7 @@ Work on the feasibility study
 ### 9/17/2019 (0.5 hour)
 Restructured the Wiki
 
-### 9/18/2019 (3.5 hours)
+### 9/18/2019 (4.5 hours)
 Adding Milestones and issues from the feasibility study to the ZenHub-Workspace, team meeting
 
-# Total: 16 hours
+# Total: 17 hours
