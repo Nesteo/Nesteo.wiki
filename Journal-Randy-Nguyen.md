@@ -33,4 +33,7 @@ Viewed data sheets. Completed Team Eval 1. Looked into HTTP and Retrofit librari
 ### 09/16/2019 (1.5 Hour):
 Work on Feasibility report. Troubleshoot Google Maps API in flutter. Feasibility report call.
 
-# Total: 16 Hours
+### 09/17/2019 (2.5 Hour):
+Installed Android Studio, Flutter, and XCode on a Mac laptop. Troubleshooting iOS app and ran the Google Maps app for the feasibility study.
+
+# Total: 18.5 Hours
