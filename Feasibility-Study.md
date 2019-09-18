@@ -154,6 +154,6 @@ The use of Linux is recommended. Developing on Windows is possible, as long as t
 
 ## Division of labor
 
-- **Alex Woods:** Expert in managing nesting box related data
-- **Marcus Wichelmann:** Expert in managing inspection related data
-- **Ashley Hendrickson:** Data import, small stuff
+- **Alex Woods:** Expert in managing nesting box related data, User management part of the management interface
+- **Marcus Wichelmann:** Expert in managing inspection related data, Management interface structe
+- **Ashley Hendrickson:** Expert in importing and exporting data
