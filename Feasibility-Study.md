@@ -64,7 +64,7 @@ Packages that will be used:
 
 ## Where will you be doing the development? What environments will you use?
 
-Development will be done with vscode ([https://code.visualstudio.com/](https://code.visualstudio.com/)) or Android Studio ([https://developer.android.com/studio/](https://developer.android.com/studio/)) using the flutter and dart-plugins on Windows and Linux.
+Development will be done with vscode ([https://code.visualstudio.com/](https://code.visualstudio.com/)) or Android Studio ([https://developer.android.com/studio/](https://developer.android.com/studio/)) using the flutter and dart-plugins on Windows and Linux. We will have Android Studio with the flutter and dart-plugins on Mac for the purpose of pushing the application to an iOS device. The demo app with Google Maps connectivity is published to both Android and iOS devices. 
 
 ![alt_text](https://imgur.com/u1NNBv3.png)
 
