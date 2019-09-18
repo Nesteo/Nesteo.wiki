@@ -18,7 +18,10 @@ There will be one repository for the frontend-code and one repository for the ba
 
 ## Will you be using a database to store information? If so, what database system? Sketch out a possible schema.
 
-To be discussed until wednesday.
+The database will be stored inside of a MariaDB instance.
+
+Here is a diagram of the latest schema:
+![](https://files.slack.com/files-pri/T35B1JAET-FNGNTRYBW/diagram.png?pub_secret=d956b2530f)
 
 ## What protocol(s) will be used between the system components?
 
