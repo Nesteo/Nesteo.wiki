@@ -139,13 +139,14 @@ The use of Linux is recommended. Developing on Windows is possible, as long as t
     *   Specify the REST-API
     *   Deliver (dummy-) data to the frontend
 *   Sprint 2
-    *   Data retrieval
+    *   Nesting Box retrieval
+    *   Inspection retrieval
 *   Sprint 3
     *   APIs for creation and management of nesting boxes
-    *   APIs for offline synchronization
+    *   APIs for creation and management of inspections
     *   (Attempt to import existing data)
 *   Sprint 4
-    *   APIs for creation and management of nesting box inspections
+    *   APIs for offline synchronization
     *   Image upload
 *   Sprint 5
     *   Razor pages website for user management and other management tasks
@@ -153,4 +154,6 @@ The use of Linux is recommended. Developing on Windows is possible, as long as t
 
 ## Division of labor
 
-To be discussed until wednesday.
+- **Alex Woods:** Expert in managing nesting box related data
+- **Marcus Wichelmann:** Expert in managing inspection related data
+- **Ashley Hendrickson:** Data import, small stuff
