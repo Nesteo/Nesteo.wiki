@@ -20,6 +20,9 @@ Meeting with a ringing association to discuss practical requirements for real-wo
 Work on feasabillity study document. Team meeting.
 
 ### 9/17/2019 (8 hours)
-Started with setting up a basic project structure with routing, authentication and RFC 7807 compilant error handling.
+Started with setting up a basic project structure with routing, authentication and RFC 7807 compliant error handling.
 
-# Total: 18.5 hour(s)
+### 9/18/2019 (9.5 hours)
+Added basic authentication support for API endpoints. Setup of database connection and created main tables. Team meeting about feasibility study.
+
+# Total: 28 hour(s)
