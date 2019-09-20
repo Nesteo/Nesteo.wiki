@@ -28,4 +28,7 @@ Added basic authentication support for API endpoints. Setup of database connecti
 ### 9/19/2019 (8 hours)
 Setup of Swagger documentation generation. Included API testing tools into the base project structure. Configured continuous integration and a Docker registry. Started with writing a Readme with information for my team members.
 
-# Total: 36 hour(s)
+### 9/20/2019 (4 hours)
+Docker-Compose deployment configured. Added a Readme with tutorials about how to get started with development and setting up a development environment.
+
+# Total: 40 hour(s)
