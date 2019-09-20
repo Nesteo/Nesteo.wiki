@@ -25,4 +25,7 @@ Started with setting up a basic project structure with routing, authentication a
 ### 9/18/2019 (9.5 hours)
 Added basic authentication support for API endpoints. Setup of database connection and created main tables. Team meeting about feasibility study.
 
-# Total: 28 hour(s)
+### 9/19/2019 (8 hours)
+Setup of Swagger documentation generation. Included API testing tools into the base project structure. Configured continuous integration and a Docker registry. Started with writing a Readme with information for my team members.
+
+# Total: 36 hour(s)
