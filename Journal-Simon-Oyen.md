@@ -25,4 +25,10 @@ Restructured the Wiki
 ### 9/18/2019 (4.5 hours)
 Adding Milestones and issues from the feasibility study to the ZenHub-Workspace, team meeting
 
-# Total: 17 hours
+### 9/22/2019 (5 hours)
+Project Setup, Research, CircleCI setup
+
+### 9/23/2019 (2 hours)
+Meeting preparation, made the project ready to start with the first sprint
+
+# Total: 24 hours
