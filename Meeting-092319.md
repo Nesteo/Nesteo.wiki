@@ -8,9 +8,9 @@
 * Ashley Hendrickson
 
 ### What?
-* Simon S. finalizes the basic layout concepts (contact Marcus for that) and starts implementing basic layouts after that
-* Simon O. finalizes the project setup and works on modeling the architecture with Randy after that
-* Randy does research into the BLoC pattern and works on modeling the architecture with Simon O. after that
+* Simon S. finalizes the basic layout concepts (contact Marcus for that) and starts implementing basic layouts
+* Simon O. finalizes the project setup and works on modeling the architecture with Randy
+* Randy does research into the BLoC pattern and works on modeling the architecture with Simon O. 
 * Marcus starts working on database communication
 * Ashley works on importing the data for testing purposes
 * Alex starts working on database communication with Marcus
