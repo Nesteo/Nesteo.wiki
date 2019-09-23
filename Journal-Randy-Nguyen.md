@@ -36,4 +36,7 @@ Work on Feasibility report. Troubleshoot Google Maps API in flutter. Feasibility
 ### 09/17/2019 (2.5 Hour):
 Installed Android Studio, Flutter, and XCode on a Mac laptop. Troubleshooting iOS app and ran the Google Maps app for the feasibility study.
 
-# Total: 18.5 Hours
+### 09/18/2019 (1.5 Hour):
+Team meeting for the feasibility study.
+
+# Total: 20 Hours
