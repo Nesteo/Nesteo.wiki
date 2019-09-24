@@ -55,9 +55,11 @@ Here the States, Events and what happens between them should be collected before
 The first offline-mode could just be a on/off switch so that we can test combinations with other states and maybe have some changed UI-Colors to signalize we are currently offline. Later we will need transitioning states to handle stuff like downloading box-info for offline mode and reserving IDs. So we have
 
 |State|Description|
+|-----|-----------|
 |OnlineState|The state when we are "online"|
 |OfflineState|The state when we are "offline"|
 
 |Event|Description|
+|-----|-----------|
 |OfflineEvent|Signals to switch to offline mode|
 |OnlineEvent|Signals to switch to online mode|
