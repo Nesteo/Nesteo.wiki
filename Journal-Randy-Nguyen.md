@@ -39,4 +39,10 @@ Installed Android Studio, Flutter, and XCode on a Mac laptop. Troubleshooting iO
 ### 09/18/2019 (1.5 Hour):
 Team meeting for the feasibility study.
 
-# Total: 20 Hours
+### 09/23/2019 (2.5 Hour):
+Install Unbuntu VM on Windows laptop. Attended team's sprint 1 meeting.
+
+### 09/24/2019 (1 Hour):
+Followed a Youtube tutorial series on BLoC design pattern for Flutter.
+
+# Total: 23.5 Hours
