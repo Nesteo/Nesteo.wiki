@@ -31,4 +31,7 @@ Project Setup, Research, CircleCI setup
 ### 9/23/2019 (3 hours)
 Meeting preparation, made the project ready to start with the first sprint, team meeting
 
+### 9/25/2019 (4 hours)
+Created and worked on issues, project setup
+
 # Total: 25 hours
