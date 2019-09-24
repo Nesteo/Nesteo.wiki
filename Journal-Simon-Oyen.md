@@ -28,7 +28,7 @@ Adding Milestones and issues from the feasibility study to the ZenHub-Workspace,
 ### 9/22/2019 (5 hours)
 Project Setup, Research, CircleCI setup
 
-### 9/23/2019 (2 hours)
-Meeting preparation, made the project ready to start with the first sprint
+### 9/23/2019 (3 hours)
+Meeting preparation, made the project ready to start with the first sprint, team meeting
 
-# Total: 24 hours
+# Total: 25 hours
