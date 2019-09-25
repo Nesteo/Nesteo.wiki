@@ -42,7 +42,7 @@ Team meeting for the feasibility study.
 ### 09/23/2019 (2.5 Hour):
 Install Unbuntu VM on Windows laptop. Attended team's sprint 1 meeting.
 
-### 09/24/2019 (1 Hour):
-Followed a Youtube tutorial series on BLoC design pattern for Flutter.
+### 09/24/2019 (4.5 Hour):
+Followed a Youtube tutorial series on BLoC design pattern for Flutter. 3.5 hours was spent on researching how to create environment variables for api keys in Windows and MacOS.
 
-# Total: 23.5 Hours
+# Total: 27 Hours
