@@ -34,7 +34,7 @@ Meeting preparation, made the project ready to start with the first sprint, team
 ### 9/24/2019 (4 hours)
 Created and worked on issues, project setup
 
-### 9/25/2019 (3.5 hours)
-Implemented a basic page control system (3.5 hours)
+### 9/25/2019 (6.5 hours)
+Implemented a basic page control system (3.5 hours), researched and documented how to get images through camera and gallery (3 hours)
 
-# Total: 28.5 hours
+# Total: 31.5 hours
