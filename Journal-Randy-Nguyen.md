@@ -45,4 +45,7 @@ Install Unbuntu VM on Windows laptop. Attended team's sprint 1 meeting.
 ### 09/24/2019 (4.5 Hour):
 Followed a Youtube tutorial series on BLoC design pattern for Flutter. 3.5 hours was spent on researching how to create environment variables for api keys in Windows and MacOS.
 
-# Total: 27 Hours
+### 09/25/2019 (1 Hour):
+Connected the BoxList screen to the app.
+
+# Total: 28 Hours
