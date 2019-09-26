@@ -13,37 +13,45 @@ there could be a state for each, for example
 * MapScreenState
 * ListScreenState
 
-The LoginScreen could be the thing that is shown on App-Start (there is an Event built-in for this).
+The LoginScreen may be shown immediately when the app starts (there is an Event built-in for this).
 
-When the Login finishes, an event can be dispatched to the PageControlBloc (name is subject to be changed) which then changes its state to MapScreenState (our default-view). This leads the BlocBuilder to rebuilt the View and display the Map.
+When the user logs in, an event can be dispatched to the PageControlBloc (name is subject to be changed) which then changes the app's state to MapScreenState (our default-view). The BlocBuilder will rebuild the View and display the Map.
 
 Of course we can build in transitioning-states so that we can load in stuff before displaying the map or something like this. At first we should consider transitioning states for all views and maybe reduce that later.
 
 ## Possible Naming-Conventions
 
-We don't have to worry about the naming-conventions of the screens/views as that is all just in the presentation-layer (we just use the names from there so that it's easier for us to see connections).
+We do not have to worry about the naming-conventions of the screens/views as that is all just in the presentation-layer (we just use the names from there so that it's easier for us to see connections).
 
-For the states that control immediate display of a screen i would suggest
+For the states that control immediate display of a screen, I would suggest:
 * for screen `Map` the state is `MapScreenState`
 
-For states that are transitioning states to another screen i suggest
+For states that are transitioning states to another screen I would suggest:
 * for transitioning to screen `Map` the state is `ToMapScreenState`
 
-Events can't always be named corresponding to a screen or state so there context should be used, but they should always end with `Event`
+Events cannot always be named corresponding to a screen or state so there context should be used, but they should always end with `Event`
 
 The future might show that this needs to be reworked, but for the first outlines these conventions could be used.
 
 ## Definitions
 
-Here the States, Events and what happens between them should be collected before implementing.
+States, Events and what happens between these should be documented before implementing.
 
 ### PageControl
 
 |State|Description|
 |-----|-----------|
 |LoginScreenState|The initial state of the PageControlBloc, will most likely be changed by an event sent by an login-managing bloc|
-|ToMapScreenState|Transitioning state before changing to the map screen, is the state after a GoToMapEvent event is dispatched|
-|MapScreenState|State when the map screen is shown, is the state after a MapEvent event is dispatched|
+|ToHomeScreenState|Transitioning state before changing to the home screen. This state is after GoToHomeEvent dispatched.|
+|HomeScreenState|State when the home screen is shown. This state is after HomeEvent is dispatched.|
+|ToMapScreenState|Transitioning state before changing to the map screen. This state is after GoToMapEvent dispatched.|
+|MapScreenState|State when the map screen is shown. This state is after MapEvent event is dispatched.|
+|ToNewBoxScreenState|Transitioning state before changing to the new box screen. This state is after GoToNewBoxEvent dispatched.|
+|NewBoxScreenState|State when the new box screen is shown. This state is after NewBoxEvent is dispatched.|
+|ToInfoBoxScreenState|Transitioning state before changing to the box info screen. This state is after GoToInfoBoxEvent dispatched.|
+|InfoBoxScreenState|State when the box info screen is shown. This state is after InfoBoxEvent is dispatched.|
+|ToInspectionScreenState|Transitioning state before changing to the inspection screen. This state is after GoToInspectionEvent dispatched.|
+|InspectionScreenState|State when the inspection screen is shown. This state is after InspectionEvent is dispatched.|
 
 |Event|Description|
 |-----|-----------|
