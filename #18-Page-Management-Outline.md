@@ -55,8 +55,18 @@ States, Events and what happens between these should be documented before implem
 
 |Event|Description|
 |-----|-----------|
+|GoToHomeEvent|Event that signals that the home screen should be shown, leads to a transitioning state ToHomeScreenState|
+|HomeEvent|Event that signals to show the home screen, leads to state HomeScreenState|
 |GoToMapEvent|Event that signals that the map screen should be shown, leads to a transitioning state ToMapScreenState|
 |MapEvent|Event that signals to show the map screen, leads to state MapScreenState|
+|GoToBoxListEvent|Event that signals that the box list screen should be shown, leads to a transitioning state ToBoxListScreenState|
+|BoxListEvent|Event that signals to show the box list screen, leads to state BoxListScreenState|
+|GoToNewBoxEvent|Event that signals that the new box screen should be shown, leads to a transitioning state ToNewBoxScreenState|
+|NewBoxEvent|Event that signals to show the new box screen, leads to state NewBoxScreenState|
+|GoToInfoBoxEvent|Event that signals that the box info screen should be shown, leads to a transitioning state ToInfoBoxScreenState|
+|InfoBoxEvent|Event that signals to show the box info screen, leads to state InfoBoxScreenState|
+|GoToInspectionEvent|Event that signals that the inspection screen should be shown, leads to a transitioning state ToInspectionScreenState|
+|InspectionEvent|Event that signals to show the inspection screen, leads to state InspectionScreenState|
 
 ### OfflineMode
 
