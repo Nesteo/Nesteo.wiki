@@ -48,7 +48,7 @@ Followed a Youtube tutorial series on BLoC design pattern for Flutter. 3.5 hours
 ### 09/25/2019 (3.5 Hour):
 Connected the existing BoxList screen to the app. Created and connected screens for the homepage, boxes, and inspection.
 
-### 09/26/2019 (0.5 Hour):
+### 09/26/2019 (1 Hour):
 Initial search for multi-language in Flutter, found a VS Code extension as well as two other helpful links that I sent to the group. Edited Issue #18 documentation for new State/Event definitions and grammar tweaks. 
 
-# Total: 31 Hours
+# Total: 32 Hours
