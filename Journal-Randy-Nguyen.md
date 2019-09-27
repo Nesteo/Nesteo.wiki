@@ -51,7 +51,7 @@ Connected the existing BoxList screen to the app. Created and connected screens 
 ### 09/26/2019 (1 Hour):
 Initial search for multi-language in Flutter, found a VS Code extension as well as two other helpful links that I sent to the group. Edited Issue #18 documentation for new State/Event definitions and grammar tweaks. 
 
-### 09/27/2019 (2.5 Hour):
-Using the Flutter-Internationalize tool in VS Code. Created EN and DE terms for login page. Found a statement that forces localization.
+### 09/27/2019 (3.5 Hour):
+Using the Flutter-Internationalize tool in VS Code. Created EN and DE terms for login page. Found a statement that forces localization. Created language terms for box info. Started Issue #25 documentation.
 
 # Total: 34.5 Hours
