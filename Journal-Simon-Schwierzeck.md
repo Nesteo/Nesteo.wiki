@@ -9,10 +9,14 @@ prospectus meeting with entire project group.
 Prospectus presentation.
 
 ### 9/16/19 (3 hours)
-Feasibility study preperations & discussion.
+Feasibility study preparations & discussion.
 Feasibility study presentation.
 
 ### 9/18/19 (2 hours)
 Team meeting & database specification.
 
-# Total: 9.5 hours
+### 9/27/19 (3 hours)
+Working on App-layout
+Creating the list-view for the Boxes + sorting options
+
+# Total: 12.5 hours
