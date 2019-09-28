@@ -54,7 +54,7 @@ Initial search for multi-language in Flutter, found a VS Code extension as well 
 ### 09/27/2019 (3.5 Hour):
 Using the Flutter-Internationalize tool in VS Code. Created EN and DE terms for login page. Found a statement that forces localization. Created language terms for box info. Started Issue #25 documentation.
 
-### 09/28/2019 (0.5 Hour):
-Created a pull request for internationalization. Began Sprint 1 report.
+### 09/28/2019 (2 Hour):
+Created a pull request for internationalization. Began Sprint 1 report. Video call with Ashley to try to run his converter script on my linux vm (1.5 Hours).
 
-# Total: 36 Hours
+# Total: 37.5 Hours
