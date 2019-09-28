@@ -13,7 +13,7 @@ Propectus call
 ### 09/10/2019 (1 hour)
 Project meeting over google hang hang out divide up task
 
-## 09/27/2019 (8.5 hour)
+### 09/27/2019 (8.5 hour)
 I'm not familiar with python at all so it took even longer cause I had to learn the syntax then I had to learn some of the syntax for sql. 
 
 Wrote a xlsx to sql converter documented it
