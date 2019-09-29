@@ -37,7 +37,13 @@ Created and worked on issues, project setup
 ### 9/25/2019 (6.5 hours)
 Implemented a basic page control system (3.5 hours), researched and documented how to get images through camera and gallery (3 hours)
 
+### 9/26/2019 (5 hours)
+Created a more advanced version of the login screen and replaced the old one, made some configurations
+
+### 9/27/2019 (5 hours)
+Started to reorganize how pages could be displayed to have more control
+
 ### 9/28/2019 (4 hours)
 Restructured the page control system, converted existing pages to the new format
 
-# Total: 35.5 hours
+# Total: 45.5 hours
