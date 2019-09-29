@@ -19,4 +19,8 @@ Team meeting & database specification.
 Working on App-layout
 Creating the list-view for the Boxes + sorting options
 
-# Total: 12.5 hours
+### 9/27/19 (3 hours)
+Working on App-layout
+Creating the detailed Box screen
+
+# Total: 15.5 hours
