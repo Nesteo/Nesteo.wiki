@@ -27,4 +27,4 @@ Creating the detailed Box screen
 Working on App-layout
 Creating detailed inspection screen, new inspection screen + navigation, 
 
-# Total: 15.5 hours
+# Total: 20.0 hours
