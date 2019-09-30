@@ -60,7 +60,7 @@ Created a pull request for internationalization. Began Sprint 1 report. Video ca
 ### 09/29/2019 (6 Hour):
 Reviewed and merge final pull requests for Sprint 1. Created and reviewed the sprint report. Team Evaluation.
 
-### 09/30/2019 (1.5 Hour):
-Added German to the screen titles and inspection info page. Created a pull request for these commits.
+### 09/30/2019 (2 Hour):
+Added German to the screen titles and inspection info page. Created a pull request for these commits. Corrected German terms and merged.
 
-# Total: 44.5 Hours
+# Total: 45 Hours
