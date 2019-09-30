@@ -63,4 +63,4 @@ Reviewed and merge final pull requests for Sprint 1. Created and reviewed the sp
 ### 09/30/2019 (1.5 Hour):
 Added German to the screen titles and inspection info page. Created a pull request for these commits.
 
-# Total: 45 Hours
+# Total: 44.5 Hours
