@@ -34,4 +34,4 @@ Docker-Compose deployment configured. Added a Readme with tutorials about how to
 ### 9/29/2019 (7 hours)
 Creation of the main API structure for the retrieval of dummy data. Creation of new issues and epics for progress tracking. Sprint release created. Contribution to sprint report. Team evaluation.
 
-# Total: 40 hour(s)
+# Total: 47 hour(s)
