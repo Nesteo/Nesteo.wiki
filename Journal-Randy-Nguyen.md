@@ -57,4 +57,7 @@ Using the Flutter-Internationalize tool in VS Code. Created EN and DE terms for 
 ### 09/28/2019 (2 Hour):
 Created a pull request for internationalization. Began Sprint 1 report. Video call with Ashley to try to run his converter script on my linux vm (1.5 Hours).
 
-# Total: 37.5 Hours
+### 09/29/2019 (6 Hour):
+Reviewed and merge final pull requests for Sprint 1. Created and reviewed the sprint report. Team Evaluation.
+
+# Total: 43.5 Hours
