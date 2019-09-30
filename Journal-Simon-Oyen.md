@@ -46,4 +46,7 @@ Started to reorganize how pages could be displayed to have more control
 ### 9/28/2019 (4 hours)
 Restructured the page control system, converted existing pages to the new format
 
-# Total: 45.5 hours
+### 9/29/2019 (3 hours)
+Created a map screen layout, some github related administrative work
+
+# Total: 48.5 hours
