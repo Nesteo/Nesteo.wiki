@@ -49,4 +49,7 @@ Restructured the page control system, converted existing pages to the new format
 ### 9/29/2019 (3 hours)
 Created a map screen layout, some github related administrative work
 
-# Total: 48.5 hours
+### 9/30/2019 (7.5 hours)
+Configured a lot of playstore release stuff so we can test the app on our phones easier
+
+# Total: 56 hours
