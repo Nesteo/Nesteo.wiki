@@ -37,4 +37,4 @@ Creation of the main API structure for the retrieval of dummy data. Creation of 
 ### 9730/2019 (3 hours)
 Meeting with the frontend team to setup the play store entry for the app. Logo created.
 
-# Total: 47 hour(s)
+# Total: 50 hour(s)
