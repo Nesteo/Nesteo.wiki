@@ -56,6 +56,7 @@ Included below is our burndown chart. We thought the deadline for Sprint 1 was o
 
 During the sprint, we added and completed two new issues for basic camera and multi-language support which were three story points in total. Due to one of our teammates being out with a sickness, one issue was partially finished and will be added to Sprint 2.
 
+![Burndown Chart Sprint 1](https://user-images.githubusercontent.com/37269917/65842430-76d64a00-e2f9-11e9-9851-8def937a6402.PNG)
 
 ## Changes To The Burndown Chart
 ### Issues Moved for Sprint 2
