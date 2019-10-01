@@ -27,4 +27,11 @@ Creating the detailed Box screen
 Working on App-layout
 Creating detailed inspection screen, new inspection screen + navigation, 
 
-# Total: 20.0 hours
+### 9/30/19 (1.5 hours)
+misc
+
+### 10/1/19 (5.5 hours)
+Working on App-layout
+Creating new box screen, testing widgets for forms & dropdown menus, add localization for new Strings. 
+
+# Total: 27.0 hours
