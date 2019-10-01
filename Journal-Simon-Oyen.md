@@ -52,4 +52,7 @@ Created a map screen layout, some github related administrative work
 ### 9/30/2019 (7.5 hours)
 Configured a lot of playstore release stuff so we can test the app on our phones easier
 
-# Total: 56 hours
+### 10/01/2019 (5 hours)
+Installed everything needed to run an instance of the backend and started to work on the communication parts of the app
+
+# Total: 61 hours
