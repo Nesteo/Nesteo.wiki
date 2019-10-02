@@ -55,4 +55,7 @@ Configured a lot of playstore release stuff so we can test the app on our phones
 ### 10/01/2019 (5 hours)
 Installed everything needed to run an instance of the backend and started to work on the communication parts of the app
 
-# Total: 61 hours
+### 10.02.2019 (3.5 hours)
+Continued implementing API Services and models
+
+# Total: 64.5 hours
