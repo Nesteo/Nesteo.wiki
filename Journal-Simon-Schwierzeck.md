@@ -34,4 +34,9 @@ misc
 Working on App-layout
 Creating new box screen, testing widgets for forms & dropdown menus, add localization for new Strings. 
 
-# Total: 27.0 hours
+### 10/2/19 (3.5 hours)
+Figuring installation problems out,
+creating stateful widget for new box screen
+
+
+# Total: 30.5 hours
