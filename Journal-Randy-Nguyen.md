@@ -64,6 +64,6 @@ Reviewed and merge final pull requests for Sprint 1. Created and reviewed the sp
 Added German to the screen titles and inspection info page. Created a pull request for these commits. Corrected German terms and merged.
 
 ### 10/02/2019 (2 Hour):
-Installed Docker and Dotnet runtime onto Linux VM.
+Installed Docker and Dotnet runtime onto Linux VM. Connection inside the VM was intermittent because I was using wireless internet at the University so troubleshooting took longer than expected.
 
-# Total: 47 Hours
+# Total: 46.5 Hours
