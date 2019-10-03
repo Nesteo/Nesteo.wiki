@@ -63,7 +63,8 @@ Reviewed and merge final pull requests for Sprint 1. Created and reviewed the sp
 ### 09/30/2019 (2 Hour):
 Added German to the screen titles and inspection info page. Created a pull request for these commits. Corrected German terms and merged.
 
-### 10/02/2019 (2 Hour):
-Installed Docker and Dotnet runtime onto Linux VM. Connection inside the VM was intermittent because I was using wireless internet at the University so troubleshooting took longer than expected.
+### 10/02/2019 (6 Hour):
+Installed Docker and Dotnet runtime onto Linux VM. Connection inside the VM was intermittent because I was using wireless internet at the University so troubleshooting took longer than expected (2 Hours). 
+Researched the Geolocator and Location libraries. Could not implement the Geolocator library because we would need to change all dependencies to AndroidX. Working on implementing the Location library.
 
-# Total: 46.5 Hours
+# Total: 50.5 Hours
