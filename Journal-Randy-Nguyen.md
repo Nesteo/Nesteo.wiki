@@ -70,4 +70,7 @@ Researched the Geolocator and Location libraries. Could not implement the Geoloc
 ### 10/03/2019 (6 Hour):
 Updated dependencies to AndroidX. Worked on using Geolocator but ran into issues with async widgets when our screens are extending non-async widgets and could not create global location variables.
 
-# Total: 56.5 Hours
+### 10/04/2019 (1 Hour):
+Meeting setup and slack activity.
+
+# Total: 57.5 Hours
