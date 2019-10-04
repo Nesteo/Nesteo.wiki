@@ -67,4 +67,7 @@ Added German to the screen titles and inspection info page. Created a pull reque
 Installed Docker and Dotnet runtime onto Linux VM. Connection inside the VM was intermittent because I was using wireless internet at the University so troubleshooting took longer than expected (2 Hours). 
 Researched the Geolocator and Location libraries. Could not implement the Geolocator library because we would need to change all dependencies to AndroidX. Working on implementing the Location library.
 
-# Total: 50.5 Hours
+### 10/03/2019 (6 Hour):
+Updated dependencies to AndroidX. Worked on using Geolocator but ran into issues with async widgets when our screens are extending non-async widgets and could not create global location variables.
+
+# Total: 56.5 Hours
