@@ -73,4 +73,7 @@ Updated dependencies to AndroidX. Worked on using Geolocator but ran into issues
 ### 10/04/2019 (1 Hour):
 Meeting setup and slack activity.
 
-# Total: 57.5 Hours
+### 10/06/2019 (0.5 Hour):
+Review and post error message for the new box dialogue pull request.
+
+# Total: 58 Hours
