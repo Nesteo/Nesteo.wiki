@@ -73,7 +73,13 @@ Updated dependencies to AndroidX. Worked on using Geolocator but ran into issues
 ### 10/04/2019 (1 Hour):
 Meeting setup and slack activity.
 
+### 10/05/2019 (1 Hour):
+Meeting with Marcus and Alex. Alex did not attend.
+
 ### 10/06/2019 (0.5 Hour):
 Review and post error message for the new box dialogue pull request.
 
-# Total: 58 Hours
+### 10/07/2019 (1.5 Hour):
+Meeting with Ashley to help him run the server in a docker container. Team meeting to discuss the remaining time on the sprint as well as team composition in the next sprint. 
+
+# Total: 60.5 Hours
