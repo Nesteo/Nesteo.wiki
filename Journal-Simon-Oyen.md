@@ -58,4 +58,7 @@ Installed everything needed to run an instance of the backend and started to wor
 ### 10.02.2019 (3.5 hours)
 Continued implementing API Services and models
 
+### 10.08.2019 (4 hours)
+Finished implementing API Services, Repositories and Models
+
 # Total: 64.5 hours
