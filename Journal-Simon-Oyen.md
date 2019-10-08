@@ -61,4 +61,4 @@ Continued implementing API Services and models
 ### 10.08.2019 (4 hours)
 Finished implementing API Services, Repositories and Models
 
-# Total: 64.5 hours
+# Total: 72.5 hours
