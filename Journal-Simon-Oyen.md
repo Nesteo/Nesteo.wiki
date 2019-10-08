@@ -58,7 +58,10 @@ Installed everything needed to run an instance of the backend and started to wor
 ### 10.02.2019 (3.5 hours)
 Continued implementing API Services and models
 
+### 10.07.2019 (1.5 hours)
+Team meeting, Research on API Usage with Flutter
+
 ### 10.08.2019 (4 hours)
 Finished implementing API Services, Repositories and Models
 
-# Total: 72.5 hours
+# Total: 74 hours
