@@ -85,4 +85,7 @@ Meeting with Ashley to help him run the server in a docker container. Team meeti
 ### 10/09/2019 (4 Hour):
 Finished working on the issue of centering the map on device location. Created a test file for the location bloc and verified that checks have passed for the pull request.
 
-# Total: 64.5 Hours
+### 10/10/2019 (0.5 Hour):
+Add German to the app bar.
+
+# Total: 65 Hours
