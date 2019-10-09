@@ -82,7 +82,7 @@ Review and post error message for the new box dialogue pull request.
 ### 10/07/2019 (1.5 Hour):
 Meeting with Ashley to help him run the server in a docker container. Team meeting to discuss the remaining time on the sprint as well as team composition in the next sprint. 
 
-### 10/09/2019 (3.5 Hour):
+### 10/09/2019 (4 Hour):
 Finished working on the issue of centering the map on device location. Created a test file for the location bloc and verified that checks have passed for the pull request.
 
-# Total: 64 Hours
+# Total: 64.5 Hours
