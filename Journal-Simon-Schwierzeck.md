@@ -37,7 +37,10 @@ Creating new box screen, testing widgets for forms & dropdown menus, add localiz
 ### 10/7/19 (1 hours)
 Team meeting
 
-### 10/2/19 (2 hours)
+### 10/8/19 (2 hours)
 fixing space overflow when opening keyboard
 
-# Total: 33.5 hours
+### 10/9/19 (4.5 hours)
+fixing space overflow when opening keyboard
+
+# Total: 38 hours
