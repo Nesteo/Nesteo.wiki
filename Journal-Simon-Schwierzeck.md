@@ -41,6 +41,6 @@ Team meeting
 fixing space overflow when opening keyboard
 
 ### 10/9/19 (4.5 hours)
-fixing space overflow when opening keyboard
+inspection screen layout + login screen state
 
 # Total: 38 hours
