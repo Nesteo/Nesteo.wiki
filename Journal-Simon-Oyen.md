@@ -64,4 +64,7 @@ Team meeting, Research on API Usage with Flutter
 ### 10.08.2019 (4 hours)
 Finished implementing API Services, Repositories and Models
 
-# Total: 74 hours
+### 10.09.2019 (5 hours)
+Added new logic that makes using the map easier
+
+# Total: 79 hours
