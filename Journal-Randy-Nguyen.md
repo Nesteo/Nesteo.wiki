@@ -88,7 +88,7 @@ Finished working on the issue of centering the map on device location. Created a
 ### 10/10/2019 (2 Hour):
 Add German to the app bar and new inspection screen. Review pull requests for new inspection screen and login slider.
 
-### 10/11/2019 (1 Hour):
-Begin researching methods to display data. Experimented with a Future<String> get method within the same class as the widget.
+### 10/11/2019 (3 Hour):
+Begin researching methods to display data. Experimented with a Future<String> get method within the same class as the widget. Started creating a bloc to stream nesting box data.
 
-# Total: 67.5 Hours
+# Total: 69.5 Hours
