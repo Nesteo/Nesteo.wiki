@@ -46,4 +46,7 @@ inspection screen layout + login screen state
 ### 10/10/19 (1.5 hours)
 login screen now flexible in respect to different resolution devices
 
-# Total: 39.5 hours
+### 10/11/19 (4 hours)
+implement android back button functionality
+
+# Total: 43.5 hours
