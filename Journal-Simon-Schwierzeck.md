@@ -43,4 +43,7 @@ fixing space overflow when opening keyboard
 ### 10/9/19 (4.5 hours)
 inspection screen layout + login screen state
 
-# Total: 38 hours
+### 10/10/19 (1.5 hours)
+login screen now flexible in respect to different resolution devices
+
+# Total: 39.5 hours
