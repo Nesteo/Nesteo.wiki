@@ -18,7 +18,7 @@ I'm not familiar with python at all so it took even longer cause I had to learn 
 
 Wrote a xlsx to sql converter documented it
 
-### 10/03/2019 (2 hour)
+### 10/03/2019 (1.5 hour)
 Project Meeting and marcus showed me how to run the backend successfully 
 
-# Total: 14 Hours
+# Total: 15.5 Hours
