@@ -91,7 +91,7 @@ Add German to the app bar and new inspection screen. Review pull requests for ne
 ### 10/11/2019 (3 Hour):
 Begin researching methods to display data. Experimented with a Future<String> get method within the same class as the widget. Started creating a bloc to stream nesting box data.
 
-### 10/12/2019 (1 Hour):
+### 10/12/2019 (3 Hour):
 Box data can now display but only after reloading the box info screen. 
 
-# Total: 70.5 Hours
+# Total: 72.5 Hours
