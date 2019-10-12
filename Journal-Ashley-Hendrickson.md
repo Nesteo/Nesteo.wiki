@@ -21,7 +21,7 @@ Wrote a xlsx to sql converter documented it
 ### 10/03/2019 (1.5 hour)
 Project Meeting and marcus showed me how to run the backend successfully 
 
-### 10/12/2019(1 hour)
+### 10/12/2019 (1 hour)
 Setting up environment and debugging and starting power point talking to other group members figuring out task
 
 # Total: 16.5 Hours
