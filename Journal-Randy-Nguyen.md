@@ -91,7 +91,7 @@ Add German to the app bar and new inspection screen. Review pull requests for ne
 ### 10/11/2019 (3 Hour):
 Begin researching methods to display data. Experimented with a Future<String> get method within the same class as the widget. Started creating a bloc to stream nesting box data.
 
-### 10/12/2019 (3 Hour):
-Box info page will have a loading icon until request for id and description has returned.
+### 10/12/2019 (4 Hour):
+Box info page will have a loading icon until request for id and description has returned. Add get all boxes request on the box list screen.
 
-# Total: 72.5 Hours
+# Total: 74.5 Hours
