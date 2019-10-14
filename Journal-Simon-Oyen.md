@@ -67,4 +67,7 @@ Finished implementing API Services, Repositories and Models
 ### 10.09.2019 (5 hours)
 Added new logic that makes using the map easier
 
-# Total: 79 hours
+### 14.09.2019 (2 hours)
+Updated the API Services and Repositories to match the updated API spec
+
+# Total: 81 hours
