@@ -94,7 +94,7 @@ Begin researching methods to display data. Experimented with a Future<String> ge
 ### 10/12/2019 (4.5 Hour):
 Box info page will have a loading icon until request for id and description has returned. Phone call with Ashley to help him get on Zenhub and ask that he start a Powerpoint and install Flutter. Add get all boxes request on the box list screen.
 
-### 10/13/2019 (1 Hour):
-Resolved an issue with the transition from box list to box info by activating the dispatch(GetBoxEvent) when a selection is made in the list rather than when the info page starts up.
+### 10/13/2019 (2 Hour):
+Resolved an issue with the transition from box list to box info by activating the dispatch(GetBoxEvent) when a selection is made in the list rather than when the info page starts up. Review Marcus's backend changes and create InspectionData bloc for the front end.
 
-# Total: 75 Hours
+# Total: 76 Hours
