@@ -98,6 +98,6 @@ Box info page will have a loading icon until request for id and description has 
 Resolved an issue with the transition from box list to box info by activating the dispatch(GetBoxEvent) when a selection is made in the list rather than when the info page starts up. Review Marcus's backend changes and create InspectionData bloc for the front end.
 
 ### 10/14/2019 (2.5 Hour):
-Create a doodle poll for sprint 2. Team Evals. Talked to Simon O. about the data display issue. Meeting with Ashley to help him find the inspection table.
+Create a doodle poll for sprint 2. Team Evals. Talked to Simon O. about the data display issue. Meeting with Ashley to help him find the inspection table. Edits to the Sprint 2 power point.
 
 # Total: 78.5 Hours
