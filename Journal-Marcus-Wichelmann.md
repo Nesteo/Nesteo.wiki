@@ -40,7 +40,10 @@ Meeting with the frontend team to setup the play store entry for the app. Logo c
 ### 10/02/2019 (1.5 hours)
 Configured a public server instance running on https://vogelberingung-vechta.de. Took longer than expected because of unstable WiFi at university. :smile: 
 
-### 10/14/2019 (8 hours)
+### 10/13/2019 (8 hours)
 Implemented retrieval of nesting boxes and other data from the database. Slack and GitHub activity.
 
-# Total: 59.5 hour(s)
+### 10/14/2019 (5.5 hours)
+Slack communication. Backend team meeting. Implemented sample data generation tool.
+
+# Total: 65 hour(s)
