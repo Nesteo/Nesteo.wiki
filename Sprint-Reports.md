@@ -1,1 +1,0 @@
-[Sprint Report 1](https://github.com/Nesteo/Nesteo/wiki/Sprint-Report-1)
