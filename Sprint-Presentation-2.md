@@ -84,6 +84,8 @@ Team composition is unbalanced where there are more people on the front end. Sim
 
 ## Burndown Chart
 
+![Burndown Chart Sprint 2](C:\Users\Randy\Desktop\Sprint 2 Burndown Chart.PNG)
+
 ### Explanations
 App Issue #38 - Map Screen Comfort Features: This is the epic where issues regarding enhancing the map are linked.
 
