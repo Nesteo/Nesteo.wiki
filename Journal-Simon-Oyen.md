@@ -55,19 +55,22 @@ Configured a lot of playstore release stuff so we can test the app on our phones
 ### 10/01/2019 (5 hours)
 Installed everything needed to run an instance of the backend and started to work on the communication parts of the app
 
-### 10.02.2019 (3.5 hours)
+### 10/02/2019 (3.5 hours)
 Continued implementing API Services and models
 
-### 10.07.2019 (1.5 hours)
+### 10/07/2019 (1.5 hours)
 Team meeting, Research on API Usage with Flutter
 
-### 10.08.2019 (4 hours)
+### 10/08/2019 (4 hours)
 Finished implementing API Services, Repositories and Models
 
-### 10.09.2019 (5 hours)
+### 10/09/2019 (5 hours)
 Added new logic that makes using the map easier
 
-### 14.09.2019 (2 hours)
+### 10/14/2019 (2 hours)
 Updated the API Services and Repositories to match the updated API spec
 
-# Total: 81 hours
+### 10/15/2019 (3 hours)
+Merged latest changes, worked on the sprint presentation
+
+# Total: 84 hours
