@@ -2,7 +2,7 @@
 
 Prepared by: By Ashley Hendrickson, Randy Nguyen, Simon Schwierzeck, Simon Oyen, Marcus Wichelmann
 
-Link to the presentation slides: 
+## Link to the presentation slides: 
 
 [Show in the GitHub-Repository](https://github.com/Nesteo/Nesteo/blob/master/Nesteo%20Sprint%202%20Presentation.pdf)
 
