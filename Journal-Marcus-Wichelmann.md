@@ -46,4 +46,7 @@ Implemented retrieval of nesting boxes and other data from the database. Slack a
 ### 10/14/2019 (5.5 hours)
 Slack communication. Backend team meeting. Implemented sample data generation tool.
 
-# Total: 65 hour(s)
+### 10/16/2019 (3 hours)
+Retrieving inspections and species from the database implemented. Work on Sprint 2 report.
+
+# Total: 68 hour(s)
