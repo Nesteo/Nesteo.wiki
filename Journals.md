@@ -5,4 +5,3 @@
 * [Simon Schwierzeck](Journal-Simon-Schwierzeck)
 * [Randy Nguyen](Journal-Randy-Nguyen)
 * [Ashley Hendrickson](Journal-Ashley-Hendrickson)
-* [Example Journal](Example-Journal)
