@@ -103,4 +103,7 @@ Create a doodle poll for sprint 2. Team Evals. Talked to Simon O. about the data
 ### 10/15/2019 (1 Hour):
 Merged inspection data branch to the box info branch and created a get all preview for the boxes. Added progress relative to planning and burn down chart explanations to power point.
 
-# Total: 79.5 Hours
+### 10/16/2019 (1 Hour):
+Final touches on power point and Slack activity.
+
+# Total: 80.5 Hours
