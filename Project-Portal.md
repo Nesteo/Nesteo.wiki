@@ -4,7 +4,7 @@ Everything related to the Project
   * [**Project Description**](Project-Description)
   * [**Project Prospectus**](Project-Prospectus)
   * [**Feasibility Study**](Feasibility-Study)
-  * [**Sprint Reports**](Sprint-Reports)
+  * [**Sprint Reports**](Sprint-Reports-and-Presentations)
 * [**Meeting Minutes**](Meeting-Minutes)
 * [**Journals**](Journals)
   * [Simon Oyen](Journal-Simon-Oyen)
