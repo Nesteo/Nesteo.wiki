@@ -73,7 +73,7 @@ Updated the API Services and Repositories to match the updated API spec
 ### 10/15/2019 (3 hours)
 Merged latest changes, worked on the sprint presentation
 
-### 10/16/2019 (4 hours)
-Added more API support, fixed some problems, worked on the sprint presentation, created issues for sprint 3
+### 10/16/2019 (5 hours)
+Added more API support, fixed some problems, worked on the sprint presentation, created issues for sprint 3, sprint 2 presentation meeting
 
-# Total: 88 hours
+# Total: 89 hours
