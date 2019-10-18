@@ -14,9 +14,11 @@ Currently there are German and English JSON files but keys will be in English fo
 
 When the app starts, it may automatically detect your region and use one of the defined language files. 
 ```if (isSupported(locale)) lang = locale.languageCode;```
+
 The locale definitions can be accessed in any screen by importing the locale_base.dart file
 and declaring the usage of the localization.
 ```final loc = Localizations.of<LocaleBase>(context, LocaleBase);```
+
 You access the specific definition with Localizations.GroupName.KeyName which is a string.
 ```loc.login.username```
 
