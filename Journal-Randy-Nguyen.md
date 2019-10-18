@@ -106,4 +106,7 @@ Merged inspection data branch to the box info branch and created a get all previ
 ### 10/16/2019 (2 Hour):
 Final touches on power point and Slack activity. Add power point transcription to Github and present Sprint 2 materials.
 
-# Total: 81.5 Hours
+### 10/18/2019 (0.5 Hour):
+Multi-language support documented to frontend wiki.
+
+# Total: 82 Hours
