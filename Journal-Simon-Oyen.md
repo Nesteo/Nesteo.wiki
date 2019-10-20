@@ -76,4 +76,10 @@ Merged latest changes, worked on the sprint presentation
 ### 10/16/2019 (5 hours)
 Added more API support, fixed some problems, worked on the sprint presentation, created issues for sprint 3
 
-# Total: 89 hours
+### 10/19/2019 (3 hours)
+Prepared cleanup of the page control system and started to work on that
+
+### 10/20/2019 (3 hours)
+Finished cleaning up the page control system and uploaded an update to the playstore
+
+# Total: 95 hours
