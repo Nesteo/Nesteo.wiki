@@ -109,4 +109,10 @@ Final touches on power point and Slack activity. Add power point transcription t
 ### 10/18/2019 (0.5 Hour):
 Multi-language support documented to frontend wiki.
 
-# Total: 82 Hours
+### 10/21/2019 (2 Hour):
+Install new Linux VM on desktop and install docker tools.
+
+### 10/22/2019 (3 Hour):
+Install .Net SDK and Rider IDE. Troubleshooting server connection in Rider.
+
+# Total: 87 Hours
