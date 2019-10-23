@@ -49,10 +49,13 @@ login screen now flexible in respect to different resolution devices
 ### 10/11/19 (5 hours)
 implement android back button functionality
 
-### 10/11/19 (4 hours)
+### 10/12/19 (4 hours)
 implement android back button functionality
 
-### 10/11/19 (3 hours)
+### 10/16/20 (3 hours)
+Sprint 2 Meeting
+
+### 10/23/20 (3 hours)
 implement android back button functionality
 
-# Total: 51.5 hours
+# Total: 57.5 hours
