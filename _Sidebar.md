@@ -12,7 +12,6 @@ Sitemap
     * [Marcus Wichelmann](Journal-Marcus-Wichelmann)
     * [Simon Schwierzeck](Journal-Simon-Schwierzeck)
     * [Randy Nguyen](Journal-Randy-Nguyen)
-    * [Ashley Hendrickson](Journal-Ashley-Hendrickson)
 * [**Documentation**](Documentation)
   * [**Frontend Wiki**](Frontend-Wiki)
   * [**Backend Wiki**](Backend-Wiki)
