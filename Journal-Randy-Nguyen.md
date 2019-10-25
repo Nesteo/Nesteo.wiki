@@ -115,4 +115,7 @@ Install new Linux VM on desktop and install docker tools.
 ### 10/22/2019 (3 Hour):
 Install .Net SDK and Rider IDE. Troubleshooting server connection in Rider.
 
-# Total: 87 Hours
+### 10/23/2019 (2 Hour):
+Watched [C# Tutorial For Beginners - Learn C# Basics in 1 Hour](https://www.youtube.com/watch?v=gfkTfcpWqAY) and [Unit Testing C# Code - Tutorial for Beginners](https://www.youtube.com/watch?v=HYrXogLj7vg&t=2066s) to build an understanding for C#. Marcus helped me add the database in Rider and populate the tables.
+
+# Total: 89 Hours
