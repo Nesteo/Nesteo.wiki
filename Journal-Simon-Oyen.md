@@ -82,4 +82,10 @@ Prepared cleanup of the page control system and started to work on that
 ### 10/20/2019 (3 hours)
 Finished cleaning up the page control system and uploaded an update to the playstore
 
-# Total: 95 hours
+### 10/22/2019 (4 hours)
+Worked on the BoxListScreen
+
+### 10/26/2019 (6 hours)
+Worked on the BoxInfoScreen
+
+# Total: 105 hours
