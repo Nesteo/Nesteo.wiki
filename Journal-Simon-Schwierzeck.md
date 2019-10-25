@@ -52,10 +52,14 @@ implement android back button functionality
 ### 10/12/19 (4 hours)
 implement android back button functionality
 
-### 10/16/20 (3 hours)
+### 10/16/19(3 hours)
 Sprint 2 Meeting
 
-### 10/23/20 (3 hours)
-implement android back button functionality
+### 10/23/19(3 hours)
+implement android back button functionality (finally)
 
-# Total: 57.5 hours
+### 10/25/19(7 hours)
+enable sorting on boxlist
+changing the ui interaction when choosing sorting method
+
+# Total: 64.5 hours
