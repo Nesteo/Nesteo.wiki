@@ -49,4 +49,7 @@ Slack communication. Backend team meeting. Implemented sample data generation to
 ### 10/16/2019 (3 hours)
 Retrieving inspections and species from the database implemented. Work on Sprint 2 report.
 
-# Total: 68 hour(s)
+### 10/27/2019 (6 hours)
+Worked on implementing write-operations for the CRUD-base. Started development of unit tests for these operations, but noticed, that I have to do integration tests instead, because the used in-memory database behaves too different from the real database.
+
+# Total: 74 hour(s)
