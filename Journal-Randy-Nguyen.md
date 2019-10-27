@@ -118,7 +118,10 @@ Install .Net SDK and Rider IDE. Troubleshooting server connection in Rider.
 ### 10/23/2019 (2 Hour):
 Watched [C# Tutorial For Beginners - Learn C# Basics in 1 Hour](https://www.youtube.com/watch?v=gfkTfcpWqAY) and [Unit Testing C# Code - Tutorial for Beginners](https://www.youtube.com/watch?v=HYrXogLj7vg&t=2066s) to build an understanding for C#. Marcus helped me add the database in Rider and populate the tables.
 
+### 10/26/2019 (1 Hour):
+Exploring the code base for the backend and the Swagger API
+
 ### 10/27/2019 (3 Hour):
 Created the API method for retrieving inspections by nesting boxes in the nesting box route. Began the Sprint 3 written report. 
 
-# Total: 92 Hours
+# Total: 93 Hours
