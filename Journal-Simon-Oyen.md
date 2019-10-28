@@ -91,4 +91,7 @@ Worked on the BoxInfoScreen
 ### 10/27/2019 (5 hours)
 Worked on the map system
 
-# Total: 110 hours
+### 10/28/2019 (3 hours)
+Implemented inspection by nestingbox requests
+
+# Total: 113 hours
