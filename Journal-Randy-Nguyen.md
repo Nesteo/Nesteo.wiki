@@ -121,7 +121,7 @@ Watched [C# Tutorial For Beginners - Learn C# Basics in 1 Hour](https://www.yout
 ### 10/26/2019 (1 Hour):
 Exploring the code base for the backend and the Swagger API
 
-### 10/27/2019 (3 Hour):
-Created the API method for retrieving inspections by nesting boxes in the nesting box route. Began the Sprint 3 written report. 
+### 10/27/2019 (3.5 Hour):
+Created the API method for retrieving inspections by nesting boxes in the nesting box route. Began the Sprint 3 written report. Fixed changes that Marcus pointed out and added a inspection previews by nesting box API endpoint.
 
-# Total: 93 Hours
+# Total: 93.5 Hours
