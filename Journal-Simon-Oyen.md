@@ -88,4 +88,7 @@ Worked on the BoxListScreen
 ### 10/26/2019 (6 hours)
 Worked on the BoxInfoScreen
 
-# Total: 105 hours
+### 10/27/2019 (5 hours)
+Worked on the map system
+
+# Total: 110 hours
