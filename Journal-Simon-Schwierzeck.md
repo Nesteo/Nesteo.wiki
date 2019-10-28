@@ -62,4 +62,12 @@ implement android back button functionality (finally)
 enable sorting on boxlist
 changing the ui interaction when choosing sorting method
 
-# Total: 64.5 hours
+### 10/26/19 (7 hours)
+creating inspection list screen
+
+### 10/27/19 (4 hours)
+overhauling inspection screen
+
+### 10/28/19 (5 hours)
+displaying data on inspection screen, show inspections per box
+# Total: 82.5 hours
