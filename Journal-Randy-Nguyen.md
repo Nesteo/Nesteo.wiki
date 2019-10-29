@@ -124,4 +124,7 @@ Exploring the code base for the backend and the Swagger API
 ### 10/27/2019 (3.5 Hour):
 Created the API method for retrieving inspections by nesting boxes in the nesting box route. Began the Sprint 3 written report. Fixed changes that Marcus pointed out and added a inspection previews by nesting box API endpoint.
 
-# Total: 93.5 Hours
+### 10/28/2019 (2 Hour):
+Create unit test files for the controllers, but these were not the correct places to use unit tests. Updated Sprint 3 report with plans to move the data import issue to sprint 4.   
+
+# Total: 95.5 Hours
