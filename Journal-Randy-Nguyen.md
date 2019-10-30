@@ -127,4 +127,7 @@ Created the API method for retrieving inspections by nesting boxes in the nestin
 ### 10/28/2019 (2 Hour):
 Create unit test files for the controllers, but these were not the correct places to use unit tests. Updated Sprint 3 report with plans to move the data import issue to sprint 4.   
 
-# Total: 95.5 Hours
+### 10/29/2019 (0.5 Hour):
+Update project reflection and projected progress in Sprint 3 report.
+
+# Total: 96 Hours
