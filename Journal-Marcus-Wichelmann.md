@@ -55,4 +55,7 @@ Worked on implementing write-operations for the CRUD-base. Started development o
 ### 10/29/2019 (9.5 hours)
 Implemented integration tests for the web API methods. Fighted with Circle CI to get the tests in the CI running but, after many tries, gave up for now. Will have to pick this up later again.
 
+### 10/30/2019 (1 hour)
+Worked on sprint report
+
 # Total: 83.5 hour(s)
