@@ -52,4 +52,7 @@ Retrieving inspections and species from the database implemented. Work on Sprint
 ### 10/27/2019 (6 hours)
 Worked on implementing write-operations for the CRUD-base. Started development of unit tests for these operations, but noticed, that I have to do integration tests instead, because the used in-memory database behaves too different from the real database.
 
-# Total: 74 hour(s)
+### 10/29/2019 (9.5 hours)
+Implemented integration tests for the web API methods. Fighted with Circle CI to get the tests in the CI running but, after many tries, gave up for now. Will have to pick this up later again.
+
+# Total: 83.5 hour(s)
