@@ -94,4 +94,4 @@ Copying...
 
 ## Conclusion
 We have made great progress during this sprint and the app fastly gains fuctionallity and usefulness.
-Even though we had some difficulties with matching our time estimates, especially on the backend side, we are very statisfied with our overall progress.
+Even though we had some difficulties with matching our time estimates on the backend side, we are very statisfied with our overall progress.
