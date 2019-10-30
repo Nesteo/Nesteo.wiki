@@ -51,11 +51,14 @@ The setbacks from this sprint will affect the available time to work on Sprint 4
 
 ## Update of Burndown Chart
 ### Frontend
-Copying...
+![Sprint 3 Frontend Burndown](https://user-images.githubusercontent.com/37269917/67862269-32a4b800-faf8-11e9-83b6-0a0ba687d5e4.PNG)
+
 ### Backend
-Copying...
+![Sprint 3 Backend Burndown](https://user-images.githubusercontent.com/37269917/67862268-320c2180-faf8-11e9-8efa-81d2cdc5dc57.PNG)
 
 ### Summary
+We experienced a slower start because of the change in team configurations which affected the backend team the most. The front end team completed tasks consistently. However, the graph for the backend graph is not precise because issues that were completed this sprint were closed late while we had moved on to other issues. Sprint 4 will see an improvement because we will have gotten past the initial set up for our team change. 
+
 
 ## Changes To The Burndown Chart
 ### Issues Moved for Sprint 4
