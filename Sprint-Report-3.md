@@ -5,10 +5,12 @@ Prepared by: Simon O., Simon S., Marcus W., Randy N.
 This sprint introduced a change in team composition. Randy N. (GVSU) switched to the backend team to assist Marcus W. (HsH) as the project team is now four members. Simon O. (HsH) and Simon S. (HsH) remained on the frontend team. We decided that having dedicated roles would be more productive for team members than having to work in both frontend and backend at once.
 
 This report documents our intended goals and what we actually accomplished. Also included are reflections on our progress and problems we encountered.
+
 ## Intended Progress
 ### Mobile App
 The main focus of this sprint was to be able to send (test-) data to the backend and to finalize displaying data from the backend. This includes restructuring the screens that display data and also introducing a new screen that lists all inspections that refer to a specific nesting box.
 Besides that, issues for improvements in the documentation, an automated deployment of the app to the playstore, markers on the map and more unit tests had been created for the sprint.
+
 ### Backend
 
 Two of the highest priority implementations for the backend during this sprint were, adding management operations to CRUD base and an API method for retrieving the inspections for a given nesting box. Other issues included improving our test coverage through a combination of unit tests and integration tests and adding management APIs for nesting boxes and inspections. These management APIs will be implemented after the CRUD operations. Lastly, the lowest priority goal for this sprint was to start building a tool for importing existing data into the database. 
@@ -49,53 +51,47 @@ The setbacks from this sprint will affect the available time to work on Sprint 4
 
 ## Update of Burndown Chart
 ### Frontend
+Copying...
 ### Backend
+Copying...
 
 ### Summary
-
-
-
-
 
 ## Changes To The Burndown Chart
 ### Issues Moved for Sprint 4
 #### Frontend
-#10 Sending data to the backend
-Contains: #84 Implement services and wrappers for POST requests
-#85 Automatically generate the contents in dropdown-boxes
-#83 Automate Deployment to the Playstore
-#111 Localization of popup when sorting (box-) list(s)
+- #10 Sending data to the backend Contains: #84 Implement services and wrappers for POST requests
+- #85 Automatically generate the contents in dropdown-boxes
+- #83 Automate Deployment to the Playstore
+- #111 Localization of popup when sorting (box-) list(s)
 
 #### Backend
-#3 Data Import
-
+- #3 Data Import
+- #14 Inspection Management APIs
+- #15 Nesting Box Management APIs
 
 ### Issues Created for Sprint 4
 #### Frontend
-#121 Show a box from the list on the map
-#122 Show the info to a box form the map
-#123 Restructure the map-system
-#124 Object to json serialization
-#125 Finalize screens that only display data (Epic)
-#130 Rework and finalize screens that have data input (Epic)
-#133 Clarify the new box workflow
+- #121 Show a box from the list on the map
+- #122 Show the info to a box form the map
+- #123 Restructure the map-system
+- #124 Object to json serialization
+- #125 Finalize screens that only display data (Epic)
+- #130 Rework and finalize screens that have data input (Epic)
+- #133 Clarify the new box workflow
 
 #### Backend
-#23 Fix integration testing in CI
-#24 APIs for offline synchronization
-#25 Image upload
+- #23 Fix integration testing in CI
+- #24 APIs for offline synchronization
+- #25 Image upload
 
 ### Issues Modified for Sprint 4
 #### Frontend
-#88 Update the documentation
-#89 More unit-tests
-#11 Offline mode - closed, feature not realistic with 4 developers
-#12 Visualizing data - closed, feature not realistic with 4 developers
+- #88 Update the documentation
+- #89 More unit-tests
+- #11 Offline mode - closed, feature not realistic with 4 developers
+- #12 Visualizing data - closed, feature not realistic with 4 developers
 
-#### Backend
-#3 Data Import
-#14 Inspection Management APIs
-#15 Nesting Box Management APIs
 ## Conclusion
 We have made great progress during this sprint and the app becomes more functional and useful very fast.
 Even though we had some difficulties, especially on the backend side, we are very statisfied with our overall progress.
