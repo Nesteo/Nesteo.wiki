@@ -93,5 +93,5 @@ Copying...
 - #12 Visualizing data - closed, feature not realistic with 4 developers
 
 ## Conclusion
-We have made great progress during this sprint and the app becomes more functional and useful very fast.
+We have made great progress during this sprint and the app fastly gains fuctionallity and usefulness.
 Even though we had some difficulties, especially on the backend side, we are very statisfied with our overall progress.
