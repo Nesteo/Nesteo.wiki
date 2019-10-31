@@ -130,4 +130,7 @@ Create unit test files for the controllers, but these were not the correct place
 ### 10/29/2019 (0.5 Hour):
 Update project reflection and projected progress in Sprint 3 report.
 
-# Total: 96 Hours
+### 10/30/2019 (0.5 Hour):
+Generate burndown charts and write burndown summary. Post final Sprint 3 report to GitHub.
+
+# Total: 96.5 Hours
