@@ -133,4 +133,7 @@ Update project reflection and projected progress in Sprint 3 report.
 ### 10/30/2019 (0.5 Hour):
 Generate burndown charts and write burndown summary. Post final Sprint 3 report to GitHub.
 
-# Total: 96.5 Hours
+### 11/02/2019 (4 Hour):
+Worked on data import tool using old Stammdaten files. Currently, the program will clear the existing data and write the relevant information to the nesting box table.
+
+# Total: 100.5 Hours
