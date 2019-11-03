@@ -58,4 +58,10 @@ Implemented integration tests for the web API methods. Fighted with Circle CI to
 ### 10/30/2019 (1 hour)
 Worked on sprint report
 
-# Total: 83.5 hour(s)
+### 11/02/2019 (1 hour)
+Continued work on nesting box creation backend
+
+### 11/03/2019 (1 hour)
+Meeting regarding the nesting box creation workflow and API design
+
+# Total: 85.5 hour(s)
