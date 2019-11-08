@@ -136,4 +136,13 @@ Generate burndown charts and write burndown summary. Post final Sprint 3 report 
 ### 11/02/2019 (4 Hour):
 Worked on data import tool using old Stammdaten files. Currently, the program will clear the existing data and write the relevant information to the nesting box table.
 
-# Total: 100.5 Hours
+### 11/04/2019 (1 Hour):
+Implement readers for nesting box and inspection csvs.
+
+### 11/07/2019 (3 Hour):
+Researching lookup methods to get OwnerId and RegionId. However the datatable.find() method does not work because it uses the primary key.
+
+### 11/08/2019 (1 Hour):
+Implement lookups for OwnerId and RegionId by using a query that returns the first row that has the matching name from the nesting box csv.
+
+# Total: 105.5 Hours
