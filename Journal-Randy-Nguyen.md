@@ -142,7 +142,7 @@ Implement readers for nesting box and inspection csvs.
 ### 11/07/2019 (3 Hour):
 Researching lookup methods to get OwnerId and RegionId. However the datatable.find() method does not work because it uses the primary key.
 
-### 11/08/2019 (1 Hour):
-Implement lookups for OwnerId and RegionId by using a query that returns the first row that has the matching name from the nesting box csv.
+### 11/08/2019 (3 Hour):
+Implement lookups for OwnerId and RegionId by using a query that returns the first row that has the matching name from the nesting box csv. Added material and holesize lookups in the add nesting boxes method. Add species to the database and create a species lookup inside the add inspections method.
 
-# Total: 105.5 Hours
+# Total: 107.5 Hours
