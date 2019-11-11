@@ -94,4 +94,19 @@ Worked on the map system
 ### 10/28/2019 (3 hours)
 Implemented inspection by nestingbox requests
 
-# Total: 113 hours
+### 10/31/2019 (2 hours)
+Documentation of pagecontrol code
+
+### 11/05/2019 (3 hours)
+Fixed several problems with requests
+
+### 11/06/2019 (3 hours)
+Prepared login system
+
+### 11/09/2019 (4 hours)
+Implemented a login system
+
+### 11/10/2019 (4 hours)
+Restructured code to use login system for requests, POST requests
+
+# Total: 129 hours
