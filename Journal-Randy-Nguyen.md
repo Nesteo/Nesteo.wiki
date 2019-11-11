@@ -145,4 +145,7 @@ Researching lookup methods to get OwnerId and RegionId. However the datatable.fi
 ### 11/08/2019 (3 Hour):
 Implement lookups for OwnerId and RegionId by using a query that returns the first row that has the matching name from the nesting box csv. Added material and holesize lookups in the add nesting boxes method. Add species to the database and create a species lookup inside the add inspections method.
 
-# Total: 107.5 Hours
+### 11/10/2019 (5 Hour):
+Review PR #26. Create PR #27 for the data import, addressed requested changes and implemented exception handling for the data import.
+
+# Total: 112.5 Hours
