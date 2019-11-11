@@ -77,6 +77,7 @@ Finishing sprint 3
 ### 11/10/19 (3 hours)
 new box screen
 
-
+### 11/11/19 (... hours)
+newBox confirmation screen that show the retrieved id for putting it on the box and gives the option to add a photo.
 
 # Total: 88.5 hours
