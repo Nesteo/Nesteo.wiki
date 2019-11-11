@@ -72,7 +72,7 @@ overhauling inspection screen
 displaying data on inspection screen, show inspections per box
 
 ### 10/30/19 (3 hours)
-Finishing sprint 4
+Finishing sprint 3
 
 ### 11/10/19 (3 hours)
 new box screen
