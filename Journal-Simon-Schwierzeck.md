@@ -70,4 +70,10 @@ overhauling inspection screen
 
 ### 10/28/19 (5 hours)
 displaying data on inspection screen, show inspections per box
-# Total: 82.5 hours
+
+### 11/10/19 (3 hours)
+new box screen
+
+
+
+# Total: 85.5 hours
