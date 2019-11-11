@@ -70,4 +70,7 @@ Improved ID generation algorithm; Work on data creation/manipulation APIs; Added
 ### 11/09/2019 (3 hours)
 Finished data creation/manipulation APIs for nesting boxes and inspections; Structural code improvements
 
-# Total: 94.5 hour(s)
+### 11/10/2019 (3 hours)
+Started implementing image upload.
+
+# Total: 97.5 hour(s)
