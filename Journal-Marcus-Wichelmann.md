@@ -64,4 +64,10 @@ Continued work on nesting box creation backend
 ### 11/03/2019 (1 hour)
 Meeting regarding the nesting box creation workflow and API design
 
-# Total: 85.5 hour(s)
+### 11/08/2019 (6 hours)
+Improved ID generation algorithm; Work on data creation/manipulation APIs; Added unit tests
+
+### 11/09/2019 (3 hours)
+Finished data creation/manipulation APIs for nesting boxes and inspections; Structural code improvements
+
+# Total: 94.5 hour(s)
