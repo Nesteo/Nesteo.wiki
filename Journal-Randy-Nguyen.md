@@ -152,6 +152,6 @@ Review PR #26. Create PR #27 for the data import, addressed requested changes an
 Reset linux environment on laptop.
 
 ### 11/12/2019 (4 Hour):
-Csv parse nulls for Data Import. Move csv entities to separate directory. Counting exception occurences in import.
+Csv parse nulls for Data Import. Move csv entities to separate directory. Counting exception occurances in import.
 
 # Total: 117.5 Hours
