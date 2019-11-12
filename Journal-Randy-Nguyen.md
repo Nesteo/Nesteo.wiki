@@ -148,4 +148,10 @@ Implement lookups for OwnerId and RegionId by using a query that returns the fir
 ### 11/10/2019 (5 Hour):
 Review PR #26. Create PR #27 for the data import, addressed requested changes and implemented exception handling for the data import.
 
-# Total: 112.5 Hours
+### 11/11/2019 (1 Hour):
+Reset linux environment on laptop.
+
+### 11/12/2019 (4 Hour):
+Csv parse nulls for Data Import. Move csv entities to separate directory. Counting exception occurences in import.
+
+# Total: 117.5 Hours
