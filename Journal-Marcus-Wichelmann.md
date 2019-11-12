@@ -73,4 +73,10 @@ Finished data creation/manipulation APIs for nesting boxes and inspections; Stru
 ### 11/10/2019 (3 hours)
 Started implementing image upload.
 
-# Total: 97.5 hour(s)
+### 11/11/2019 (3 hours)
+Continued work on image upload.
+
+### 11/12/2019 (4 hours)
+Finished image upload; Added image download API endpoint; Fixed integration tests in CI
+
+# Total: 104.5 hour(s)
