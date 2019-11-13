@@ -83,7 +83,7 @@ newBox confirmation screen that shows the retrieved id
 ### 11/12/19 (4 hours)
 working on  finishing sprint 4
 
-### 11/12/19 (... hours)
+### 11/13/19 (... hours)
 finished boxlist, added functionality to text inputs, presenting sprint 4
 
 # Total: 93.5 hours
