@@ -151,7 +151,7 @@ Review PR #26. Create PR #27 for the data import, addressed requested changes an
 ### 11/11/2019 (1 Hour):
 Reset linux environment on laptop.
 
-### 11/12/2019 (4 Hour):
-Csv parse nulls for Data Import. Move csv entities to separate directory. Counting exception occurances in import.
+### 11/12/2019 (5 Hour):
+Csv parse nulls for Data Import. Move csv entities to separate directory. Counting exception occurances in import. Create new method ImportNestingBoxData that will contain all foreign entities. 
 
-# Total: 117.5 Hours
+# Total: 118.5 Hours
