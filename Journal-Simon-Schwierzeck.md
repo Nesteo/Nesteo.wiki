@@ -77,7 +77,13 @@ Finishing sprint 3
 ### 11/10/19 (3 hours)
 new box screen
 
-### 11/11/19 (... hours)
-newBox confirmation screen that show the retrieved id for putting it on the box and gives the option to add a photo.
+### 11/11/19 (1 hours)
+newBox confirmation screen that shows the retrieved id
 
-# Total: 88.5 hours
+### 11/12/19 (4 hours)
+working on  finishing sprint 4
+
+### 11/12/19 (... hours)
+finished boxlist, added functionality to text inputs, presenting sprint 4
+
+# Total: 93.5 hours
