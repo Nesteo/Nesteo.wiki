@@ -79,4 +79,7 @@ Continued work on image upload.
 ### 11/12/2019 (4 hours)
 Finished image upload; Added image download API endpoint; Fixed integration tests in CI
 
-# Total: 104.5 hour(s)
+### 11/13/2019 (4 hours)
+Work on Sprint Presentation
+
+# Total: 108.5 hour(s)
