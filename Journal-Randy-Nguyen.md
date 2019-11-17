@@ -157,4 +157,7 @@ Csv parse nulls for Data Import. Move csv entities to separate directory. Counti
 ### 11/16/2019 (1 Hour):
 User input for data import and exploring ways to not create duplicate foreign entities.
 
-# Total: 119.5 Hours
+### 11/17/2019 (2.5 Hour):
+Use dbContext.local() to check what's in staged data. Add more columns to the exception log. Fix the lookups to view both local and existing db records.
+
+# Total: 122 Hours
