@@ -154,4 +154,7 @@ Reset linux environment on laptop.
 ### 11/12/2019 (5 Hour):
 Csv parse nulls for Data Import. Move csv entities to separate directory. Counting exception occurances in import. Create new method ImportNestingBoxData that will contain all foreign entities. 
 
-# Total: 118.5 Hours
+### 11/16/2019 (1 Hour):
+User input for data import and exploring ways to not create duplicate foreign entities.
+
+# Total: 119.5 Hours
