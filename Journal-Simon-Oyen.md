@@ -109,4 +109,14 @@ Implemented a login system
 ### 11/10/2019 (4 hours)
 Restructured code to use login system for requests, POST requests
 
-# Total: 129 hours
+### 11/11/2019 (4 hours)
+Planned the bloc-mechanisms for new nesting boxes, started implementing, work on sprint presentation
+
+### 11/12/2019 (4 hours)
+Administrative work on GUI for new nesting boxes, continued bloc implementation
+
+### 11/13/2019 (4 hours)
+finished new nestingbox bloc, finished sprint presentation, administrative work on github, sprint presentation in class
+
+
+# Total: 141 hours
