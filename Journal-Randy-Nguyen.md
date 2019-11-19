@@ -160,4 +160,7 @@ User input for data import and exploring ways to not create duplicate foreign en
 ### 11/17/2019 (2.5 Hour):
 Use dbContext.local() to check what's in staged data. Add more columns to the exception log. Fix the lookups to view both local and existing db records.
 
-# Total: 122 Hours
+### 11/18/2019 (1 Hour):
+Start data export project and research ways to get column headers and rows to write to csv.
+
+# Total: 123 Hours
