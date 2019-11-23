@@ -82,4 +82,7 @@ Finished image upload; Added image download API endpoint; Fixed integration test
 ### 11/13/2019 (4 hours)
 Work on Sprint Presentation
 
-# Total: 108.5 hour(s)
+### 11/22/2019 (12.5 hours)
+Reviewed and improved data import tool
+
+# Total: 121 hour(s)
