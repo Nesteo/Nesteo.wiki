@@ -118,5 +118,11 @@ Administrative work on GUI for new nesting boxes, continued bloc implementation
 ### 11/13/2019 (4 hours)
 finished new nestingbox bloc, finished sprint presentation, administrative work on github, sprint presentation in class
 
+### 11/22/2019 (3 hours)
+worked on fixing some last problems with new nesting boxes
 
-# Total: 141 hours
+### 11/23/2019 (4 hours)
+finished new nesting boxes, started with new inspections
+
+
+# Total: 148 hours
