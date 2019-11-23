@@ -82,7 +82,13 @@ Finished image upload; Added image download API endpoint; Fixed integration test
 ### 11/13/2019 (4 hours)
 Work on Sprint Presentation
 
+### 11/19/2019 (2 hours)
+Started reviewing and improving data import tool
+
 ### 11/22/2019 (12.5 hours)
 Reviewed and improved data import tool
 
-# Total: 121 hour(s)
+### 11/23/2019 (4 hours)
+Did some more CSV import improvements; Imported real data into our testing server; Started work on management interface
+
+# Total: 127 hour(s)
