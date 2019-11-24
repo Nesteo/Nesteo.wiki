@@ -121,8 +121,11 @@ finished new nestingbox bloc, finished sprint presentation, administrative work 
 ### 11/22/2019 (3 hours)
 worked on fixing some last problems with new nesting boxes
 
-### 11/23/2019 (4 hours)
+### 11/23/2019 (6 hours)
 finished new nesting boxes, started with new inspections
 
+### 11/24/2019 (3 hours)
+sprint report, presentation work
 
-# Total: 148 hours
+
+# Total: 153 hours
