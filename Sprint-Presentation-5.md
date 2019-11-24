@@ -48,10 +48,9 @@ Marcus W.: In sprint 6 I will work on finishing the management interface as well
 Randy N: I will be making any enhancements necessary for the data export feature. For this coming sprint, I will be testing the iOS version of the app as I am the only one with a Mac that has an iPhone emulator.
 ## Update of Burndown Chart
 ### Frontend
-
-
+![Sprint 5 Front End](https://user-images.githubusercontent.com/37269917/69502689-00f8f400-0ee0-11ea-8849-483696a22a5c.PNG)
 ### Backend
-
+![Sprint 5 BackEnd](https://user-images.githubusercontent.com/37269917/69502688-00f8f400-0ee0-11ea-9722-ec25ec15017b.PNG)
 ### Summary
 #### Frontend
 Finalizing of the different screens was a task that required work everywhere in the UI-code, so the issues were closed collectively near the end of sprint 5.
