@@ -86,4 +86,4 @@ The razor pages for the management interface were delayed because dealing with t
 #33 Razor pages website for user management and other management tasks
 
 ## Conclusion
-
+This sprint saw most of the remaining implementations for this project. The next sprint will primarily be enhancements and fixes. 
