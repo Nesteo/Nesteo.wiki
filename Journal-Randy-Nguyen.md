@@ -163,4 +163,10 @@ Use dbContext.local() to check what's in staged data. Add more columns to the ex
 ### 11/18/2019 (1 Hour):
 Start data export project and research ways to get column headers and rows to write to csv.
 
-# Total: 123 Hours
+### 11/23/2019 (5 Hour):
+Continued the data export project and submitted a PR. Worked on Sprint 5 report.
+
+### 11/24/2019 (3 Hour):
+Addressed fixes for data export PR. Finished the Sprint 5 report and published it to the wiki. Worked on Sprint 5 presentation.
+
+# Total: 131 Hours
