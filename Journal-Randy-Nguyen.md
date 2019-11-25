@@ -169,4 +169,7 @@ Continued the data export project and submitted a PR. Worked on Sprint 5 report.
 ### 11/24/2019 (3 Hour):
 Addressed fixes for data export PR. Finished the Sprint 5 report and published it to the wiki. Worked on Sprint 5 presentation.
 
-# Total: 131 Hours
+### 11/25/2019 (0.5 Hour):
+Finish presentation, tag releases, and add presentation to the wiki.
+
+# Total: 131.5 Hours
