@@ -12,9 +12,8 @@ Simon S: I wanted to finish all the screens in terms of making sure every datapo
 ### Backend
 Marcus W: I intended to build a management website that’s directly hosted by the server and provides some management functionalities to all authenticated users. There will be a table with details about all registered users as well as actions for managing these, creating new ones, changing passwords and more. This will also be a good place to add download-buttons for the CSV export feature.
 
-Randy N: In the data import, I wanted to add the ability for the user to input a filename and filetype. Also the import should log any exceptions and only save any changes to the database if there were no exceptions in the file. Another task for this sprint was to implement nesting box and inspection export functions so that users can use the management interface to create csv files.  User Inputs Filename and Type
-All or Nothing ImportUser InUser Inputs Filename and Type
-All or Nothing Importputs Filename and Type
+Randy N: In the data import, I wanted to add the ability for the user to input a filename and filetype. Also the import should log any exceptions and only save any changes to the database if there were no exceptions in the file. Another task for this sprint was to implement nesting box and inspection export functions so that users can use the management interface to create csv files. 
+
 ## Progress Reflection
 ### Mobile App
 Simon O: I successfully added support for new inspections and finished up the nesting box workflow. Due to being sick for a week, my progress was pushed towards the end of the sprint, but the prioritized issues have been completed.
