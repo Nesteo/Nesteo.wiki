@@ -172,4 +172,10 @@ Addressed fixes for data export PR. Finished the Sprint 5 report and published i
 ### 11/25/2019 (0.5 Hour):
 Finish presentation, tag releases, and add presentation to the wiki.
 
-# Total: 131.5 Hours
+### 11/26/2019 (4 Hour):
+Work on using CsvHelper for data export.
+
+### 11/27/2019 (2 Hour):
+Work on outputting data as IAsyncEnumerable<string{}> for data export
+
+# Total: 138.5 Hours
