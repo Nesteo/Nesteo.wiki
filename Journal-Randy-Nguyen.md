@@ -178,4 +178,7 @@ Work on using CsvHelper for data export.
 ### 11/27/2019 (2 Hour):
 Work on outputting data as IAsyncEnumerable<string{}> for data export
 
-# Total: 138.5 Hours
+### 12/1/2019 (1.5 Hour):
+Create final report template and write abstract and ACM priciples section.
+
+# Total: 140 Hours
