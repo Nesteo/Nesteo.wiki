@@ -127,5 +127,20 @@ finished new nesting boxes, started with new inspections
 ### 11/24/2019 (3 hours)
 sprint report, presentation work
 
+### 11/27/2019 (2 hours)
+worked on image download
 
-# Total: 153 hours
+### 11/29/2019 (3 hours)
+looked into testing methods
+
+### 12/03/2019 (2 hours)
+documentation work
+
+### 12/04/2019 (4 hours)
+started working on uploads, added last missing functionalities
+
+### 12/07/2019 (3 hours)
+worked on final report and presentation
+
+
+# Total: 167 hours
