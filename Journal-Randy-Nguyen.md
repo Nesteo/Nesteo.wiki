@@ -181,4 +181,10 @@ Work on outputting data as IAsyncEnumerable<string{}> for data export
 ### 12/1/2019 (1.5 Hour):
 Create final report template and write abstract and ACM priciples section.
 
-# Total: 140 Hours
+### 12/6/2019 (0.5 Hour):
+Final Report technological growth.
+
+### 12/8/2019 (5 Hour):
+Final Report review for content and grammar. Team meeting for final tasks. Try LINQtoCSV and ServiceStack libraries for data export. Also tried helper methods inside the Select() query.
+
+# Total: 145.5 Hours
