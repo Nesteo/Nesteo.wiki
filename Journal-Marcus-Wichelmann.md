@@ -94,7 +94,13 @@ Did some more CSV import improvements; Imported real data into our testing serve
 ### 11/25/2019 (2 hours)
 Started review of export function. Fixed some issues and improved the code.
 
-### 12/087/2019 (7 hours)
+### 12/07/2019 (7 hours)
 Implemented login, logout, lockout, profile editing and password changing in management interface.
 
-# Total: 136 hour(s)
+### 12/08/2019 (3 hours)
+Design improvements in management Interface, started user management feature.
+
+### 12/09/2019 (2 hours)
+Finished management interface.
+
+# Total: 141 hour(s)
