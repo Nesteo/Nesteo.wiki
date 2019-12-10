@@ -100,7 +100,7 @@ Implemented login, logout, lockout, profile editing and password changing in man
 ### 12/08/2019 (3 hours)
 Design improvements in management Interface, started user management feature.
 
-### 12/09/2019 (2 hours)
-Finished management interface.
+### 12/09/2019 (8 hours)
+Finished management interface. Fixed data export feature. Added CSV download buttons to mangement interface. Started working on demo video.
 
-# Total: 141 hour(s)
+# Total: 147 hour(s)
