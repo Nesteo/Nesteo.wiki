@@ -187,4 +187,7 @@ Final Report technological growth.
 ### 12/8/2019 (5 Hour):
 Final Report review for content and grammar. Team meeting for final tasks. Try LINQtoCSV and ServiceStack libraries for data export. Also tried helper methods inside the Select() query.
 
-# Total: 145.5 Hours
+### 12/9/2019 (5 Hour):
+Creating first draft of video, including the live demo and audio recordings. Review PR, worked on presentation, and reviewed final report.
+
+# Total: 150.5 Hours
