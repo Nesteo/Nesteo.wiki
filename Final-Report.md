@@ -21,7 +21,8 @@ There is also a management website for administrative users. Both the app and we
 Finally, all data will be stored on our MariaDB database instance. The backend was developed in C#. 
 The large collection of excel sheets with over 5 years of ringing data and many nesting boxes provided by the Vechta ringing association have been imported into the system by a data import tool, which was built during the project, so that the existing data could be used on this platform. This allows to switch over from the old way in no time.
 
-Figure 1: System Organization
+![System Organization](https://user-images.githubusercontent.com/37269917/70624977-79a1c500-1bef-11ea-850c-d40e4cd8b36f.PNG)
+
 ## Nesteo
 ### Frontend
 #### Technical background
@@ -42,6 +43,9 @@ From the information screen, all important information is available, new inspect
 ### Backend
 #### Technical background
 The backend server is written in C# with the ASP.Net Core framework and serves an API for the mobile app as well as a simple management UI. It interfaces with the MariaDB database using the Entity Framework Core OR-Mapper and encapsulates all database management tasks in a handy service layer. Then the API and management UI call methods on this layer to retrieve, update, or add entries to the database. Images that can be uploaded using the API are not stored in the database but instead written through a Docker bind volume directly to a directory on the server disk.
+
+![Backend layers](https://user-images.githubusercontent.com/37269917/70624976-79092e80-1bef-11ea-8d1e-c9a914652368.PNG)
+
 The API consists of multiple so named API Controllers which are protected by an authentication mechanism and provide all the functionality needed by the frontend. Its documentation gets automatically generated and made available by the server as a standardized Swagger API documentation file as well as a nice looking documentation page and API testing tool.
 To make it easier to manage the users who have access to the API and therefore are allowed to use the mobile app, there is a management interface which is built with C#, Razor Pages and Bootstrap and serves exactly that purpose. It’s hosted by the same server process and is protected by a cookie based login system.
 
