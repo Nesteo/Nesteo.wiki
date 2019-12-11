@@ -5,3 +5,5 @@
 * [Sprint 5 Report](https://github.com/Nesteo/Nesteo/wiki/Sprint-Report-5)
 * [Sprint 5 Presentation](https://github.com/Nesteo/Nesteo/wiki/Sprint-Presentation-5)
 * [Final Report](https://github.com/Nesteo/Nesteo/wiki/Final-Report)
+* [Final Presentation](https://github.com/Nesteo/Nesteo/wiki/Final-Presentation)
+
