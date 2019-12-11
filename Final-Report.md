@@ -140,5 +140,6 @@ At the point where we were 4 team members instead of the initial 6, we had to ad
 
 We used the flutter framework a lot and from our perspective would definitely recommend it to other projects at this point. It might be the future of UI programming and gets the job done without too much configuration overhead.
 The feasibility-study was a really important part though, as many things in flutter are still new and experimental, so we had to make sure everything we would need for our app is already supported.
+Development on the backend side went well and the ASP.Net Core framework was very suitable for the job. Only the learning curve with this framework and the C# programming language is very steep and made it hard for one team member to get familiar with it after he switched over to the backend team in the middle of the project. But in the end this software stack was a great help for building a robust and performant server application.
 Something we could have done better, is creating more general issues for the deliverables, for example “create presentation slides for progress-reflection” or “tag the repository for the end of this sprint”. This could have helped us to organize everything better.
 Apart from that, using ZenHub with GitHub is a great idea, allows dividing up tasks very easily and provides a great overview.
