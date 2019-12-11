@@ -142,5 +142,11 @@ started working on uploads, added last missing functionalities
 ### 12/07/2019 (3 hours)
 worked on final report and presentation
 
+### 12/10/2019 (2 hours)
+Prepared presentation, presentation meeting
 
-# Total: 167 hours
+### 12/11/2019 (2 hours)
+made the repository ready for delivery
+
+
+# Total: 171 hours
