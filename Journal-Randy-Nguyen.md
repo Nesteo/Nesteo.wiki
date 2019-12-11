@@ -190,4 +190,7 @@ Final Report review for content and grammar. Team meeting for final tasks. Try L
 ### 12/9/2019 (5 Hour):
 Creating first draft of video, including the live demo and audio recordings. Review PR, worked on presentation, and reviewed final report.
 
-# Total: 150.5 Hours
+### 12/10/2019 (2 Hour):
+Reviewed presentation and attended final presentation meeting.
+
+# Total: 152.5 Hours
