@@ -89,7 +89,10 @@ finished boxlist, added functionality to text inputs, presenting sprint 4
 ### 11/23/19 (7 hours)
 finished screens that display data
 
-### 11/24/19 (... hours)
+### 11/24/19 (6 hours)
 finished screens used for data input
 
-# Total: 105.5 hours
+### 12/10/19 (1 hour)
+final presentation
+
+# Total: 111.5 hours
